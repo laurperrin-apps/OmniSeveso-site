@@ -7734,7 +7734,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "1313",
@@ -8282,7 +8282,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "1417",
@@ -9137,7 +9137,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "1510",
@@ -9856,7 +9856,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "1532",
@@ -12189,7 +12189,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2113",
@@ -13394,7 +13394,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2172",
@@ -13492,7 +13492,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2180",
@@ -15639,7 +15639,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2320",
@@ -16451,7 +16451,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2360",
@@ -17149,7 +17149,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "3610"
       ]
@@ -18481,7 +18481,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2521",
@@ -18810,7 +18810,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2524",
@@ -19299,7 +19299,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2541",
@@ -19364,7 +19364,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2542",
@@ -20165,7 +20165,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2562",
@@ -22250,7 +22250,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2680",
@@ -22487,7 +22487,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2685",
@@ -29647,7 +29647,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3120",
@@ -29702,7 +29702,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3130",
@@ -29757,7 +29757,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3140",
@@ -29894,7 +29894,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3220",
@@ -29959,7 +29959,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3230",
@@ -30123,7 +30123,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3250",
@@ -30449,7 +30449,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3310",
@@ -30595,7 +30595,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3340",
@@ -30660,7 +30660,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3350",
@@ -31208,7 +31208,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3440",
@@ -31263,7 +31263,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3450",
@@ -31328,7 +31328,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3460",
@@ -31383,7 +31383,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "3510",
@@ -47772,5 +47772,5 @@
       "sections": []
     }
   ],
-  "structureRevision": 6
+  "structureRevision": 7
 }

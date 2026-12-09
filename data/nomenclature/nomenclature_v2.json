@@ -9579,7 +9579,7 @@
         ],
         "notes": "Un entrepôt frigorifique est un entrepôt dans lequel les conditions de température et/ou d’hygrométrie sont régulées et maintenues à\nune température inférieure ou égale à 18° C en fonction des critères de conservation propres aux produits.\nUn entrepôt est considéré comme exclusivement frigorifique dès lors que la quantité de matières ou produits combustibles autres que\nles matières ou produits conservés dans l’entrepôt frigorifique est inférieure ou égale à 500 tonnes."
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "1520",
@@ -9764,7 +9764,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "1510"
       ]
@@ -10234,7 +10234,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "1631",
@@ -11677,7 +11677,7 @@
         ],
         "notes": "Nota. -\nLes porcs à l’engrais, jeunes femelles avant la première saillie et animaux en élevage de multiplication ou sélection comptent pour un\nanimal-équivalent.\nLes reproducteurs, truies (femelle saillie ou ayant mis bas) et verrats (mâles utilisés pour la reproduction) comptent pour trois animaux-\néquivalents.\nLes porcelets sevrés de moins de trente kilogrammes avant mise en engraissement ou sélection comptent pour 0,2 animal-équivalent."
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "3660"
       ]
@@ -11818,7 +11818,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2111",
@@ -12097,7 +12097,7 @@
         ],
         "notes": "Nota. -\nPour le « 1. », les volailles sont comptées en emplacements : 1 animal = 1 emplacement.\nPour le « 2. », les volailles sont comptées en utilisant les valeurs suivantes exprimées en animaux-équivalents :\n1. caille = 0,125 ;\n2. pigeon, perdrix = 0,25 ;\n3. coquelet = 0,75 ;\n4. poulet léger = 0,85 ;\n5. poule, poulet standard, poulet label, poulet biologique, poulette, poule pondeuse, poule reproductrice, faisan, pintade, canard\ncolvert = 1 ;\n6. poulet lourd = 1,15 ;\n7. canard à rôtir, canard prêt à gaver, canard reproducteur = 2 ;\n8. dinde légère = 2,20 ;\n9. dinde médium, dinde reproductrice, oie = 3 ;\n10. dinde lourde = 3,50 ;\n11. palmipèdes gras en gavage = 7."
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "3660"
       ]
@@ -12527,7 +12527,7 @@
         ],
         "notes": "Nota. - Sont exclus les chiens âgés de 4 mois ou moins, ainsi que les chiens en action de protection de troupeau détenus par des\nopérateurs détenant des bovins, ovins, caprins, porcins, équidés, au sens de l’arrêté du 30 juillet 2014 relatif à l’enregistrement des\nexploitations et des détenteurs."
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2130",
@@ -14874,7 +14874,7 @@
         ],
         "notes": "Nota : le volume de vin en cours de vieillissement qui n’est pas susceptible d’être conditionné dans l’année n’est pas à prendre en\ncompte dans la capacité de production annuelle\nNote"
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "3642"
       ]
@@ -16017,7 +16017,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "2345"
       ]
@@ -16723,7 +16723,7 @@
         ],
         "notes": "Note puissance maximum"
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "3610"
       ]
@@ -17291,7 +17291,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2450",
@@ -18133,7 +18133,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2517",
@@ -18249,7 +18249,7 @@
         ],
         "notes": ""
       },
-      "classificationReview": "automatic"
+      "classificationReview": "visual"
     },
     {
       "number": "2518",
@@ -21109,7 +21109,7 @@
         ],
         "notes": "Note puissance maximum"
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "2565"
       ]
@@ -23308,7 +23308,7 @@
         ],
         "notes": "Note déchets"
       },
-      "classificationReview": "automatic",
+      "classificationReview": "visual",
       "relatedRubrics": [
         "2710",
         "2711",
@@ -47772,5 +47772,5 @@
       "sections": []
     }
   ],
-  "structureRevision": 7
+  "structureRevision": 8
 }

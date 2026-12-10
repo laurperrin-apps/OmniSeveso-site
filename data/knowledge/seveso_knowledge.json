@@ -1,107 +1,150 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "date": "2026-12-10",
   "records": [
     {
       "code": "4701",
       "title": "Nitrate d’ammonium.",
-      "cas": [],
+      "cas": [
+        "6484-52-2"
+      ],
       "scope": "Nitrate d’ammonium.\n1. Nitrate d’ammonium et mélanges à base de nitrate d’ammonium dans lesquels la teneur en azote due au nitrate d’ammonium est :\n- comprise entre 24,5 % et 28 % en poids et qui contiennent au plus 0,4 % de substances combustibles ;\n- supérieure à 28 % en poids et qui contiennent au plus 0,2 % de substances combustibles.\nLa quantité totale susceptible d’être présente dans l’installation étant :\na) Supérieure ou égale à 350 t \nb) Supérieure ou égale à 100 t, mais inférieure à 350 t \n2. Solutions chaudes de nitrate d’ammonium dont la concentration en nitrate d’ammonium est supérieure à 80 % en poids.\nLa quantité totale susceptible d’être présente dans l’installation étant :\na) Supérieure ou égale à 350 t \nb) Supérieure ou égale à 100 t, mais inférieure à 350 t \nQuantité seuil bas au sens de l’article R. 511-10 : 350 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 500 t",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Solide comburant 3 ; irritation oculaire 2 (nitrate d’ammonium de référence, non le mélange)"
+      ],
+      "hazards": [
+        "H272",
+        "H319"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "À examiner en priorité : vérifier le classement comburant ou explosible du produit réel selon CLP et les rubriques 4200–4499 (R. 511-11 II b). La seule désignation de la rubrique ne suffit pas.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Teneur en azote, combustibles, concentration et température de solution."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Teneur en azote, combustibles, concentration et température de solution. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4702",
       "title": "Engrais solides simples et composés à base de nitrate d’ammonium",
-      "cas": [],
+      "cas": [
+        "6484-52-2"
+      ],
       "scope": "Engrais solides simples et composés à base de nitrate d’ammonium correspondant aux spécifications du règlement européen\nn° 2003/2003 du Parlement européen et du Conseil du 13 octobre 2003 relatif aux engrais ou à la norme française équivalente NF U\n42-001-1.\nI. – Engrais composés à base de nitrate d’ammonium susceptibles de subir une décomposition auto-entretenue (un engrais composé\ncontient du nitrate d’ammonium avec du phosphate et/ou de la potasse) dans lesquels la teneur en azote due au nitrate d’ammonium\nest :\n- de 15,75 % en poids ou moins sans limitation de teneur en matières combustibles ;\n- comprise entre 15,75 % et 24,5 % en poids et qui soit contiennent au maximum 0,4 % de matières organiques ou combustibles au\ntotal, soit sont conformes aux exigences de l’annexe III-2 (*) du règlement européen.\nCes engrais sont susceptibles de subir une décomposition auto-entretenue selon le test en auge défini dans le cadre de l’Organisation\ndes Nations unies (ONU) (voir Recommandations des Nations unies relatives au transport des marchandises dangereuses : Manual of\nTests and Criteria, partie III, sous-section 38.2).\nII. – Engrais simples et composés solides à base de nitrate d’ammonium (un engrais composé contient du nitrate d’ammonium avec du\nphosphate et/ou de la potasse) qui satisfont aux conditions de l’annexe III-2 (*) du règlement européen et dans lesquels la teneur en\nazote due au nitrate d’ammonium est :\n- supérieure à 24,5 % en poids, sauf pour les mélanges d’engrais simples à base de nitrate d’ammonium avec de la dolomie, du calcaire\net/ou du carbonate de calcium, dont la pureté est d’au moins 90 % ;\n- supérieure à 15,75 % en poids pour les mélanges de nitrate d’ammonium et de sulfate d’ammonium ;\n- supérieure à 28 % en poids pour les mélanges d’engrais simples à base de nitrate d’ammonium avec de la dolomie, du calcaire et/ou\ndu carbonate de calcium, dont la pureté est d’au moins 90 %.\nIII – Mélange d’engrais simples solides à base de nitrate d’ammonium avec de la dolomie, du calcaire et/ou du carbonate de calcium,\ndont la pureté est d’au moins 90 % et dans lesquels la teneur en azote due au nitrate d’ammonium est comprise entre 24,5 % et 28 %\nen poids.\nLa quantité totale d’engrais répondant à au moins un des trois critères I, II ou III ci-dessus susceptible d’être présente dans l’installation\nétant :\na) Supérieure ou égale à 1 250 t \nb) Supérieure ou égale à 500 t, mais inférieure à 1 250 t \nc) Inférieure à 500 t comportant une quantité en vrac d’engrais, dont la teneur en azote due au nitrate d’ammonium est\nsupérieure à 28 % en poids, supérieure ou égale à 250 t \nIV. – Engrais simples et composés solides à base de nitrate d’ammonium ne répondant pas aux critères I, II ou III (engrais simples et\nengrais composés non susceptibles de subir une décomposition auto-entretenue dans lesquels la teneur en azote due au nitrate\nd’ammonium est inférieure à 24,5 %).\nLa quantité totale d’engrais susceptible d’être présente dans l’installation étant supérieure ou égale à 1 250 t \nNota :\n- Concernant les engrais azotés simples et les engrais composés azotés binaires (NP ou NK) ou ternaires (NPK), ne sont à prendre en\ncompte que les engrais à base de nitrates (ex : ammonitrates). En conséquence, les engrais azotés non à base de nitrates (ex : urée)\nne sont pas comptabilisés.\n- L’identification d’un engrais à base de nitrate peut se faire par la mention de l’azote nitrique dans les documents commerciaux.\n(*) Annexe III-2 relative à l’essai de détonabilité décrit dans la section 3 (méthode 1, point 3) et la section 4 de l’annexe III du règlement\neuropéen n° 2003/2003.\nPour les produits classés dans la rubrique 4702-I :\nQuantité seuil bas au sens de l’article R. 511-10 : 5 000 t.\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t.\nPour les produits classés dans la rubrique 4702-II :\nQuantité seuil bas au sens de l’article R. 511-10 : 1 250 t.\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t.\nPour les produits classés dans la rubrique 4702-III :\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t.",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Solide comburant 3 ; irritation oculaire 2 (composant de référence, non l’engrais)"
+      ],
+      "hazards": [
+        "H272",
+        "H319"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "À examiner en priorité : vérifier le classement comburant ou explosible du produit réel selon CLP et les rubriques 4200–4499 (R. 511-11 II b). La seule désignation de la rubrique ne suffit pas.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Composition des engrais et résultats des essais réglementaires."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Composition des engrais et résultats des essais réglementaires. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4703",
       "title": "Nitrate d’ammonium ou d’engrais hors spécification",
-      "cas": [],
+      "cas": [
+        "6484-52-2"
+      ],
       "scope": "Nitrate d’ammonium : matières hors spécifications ou produits correspondants aux engrais simples à base de nitrate d’ammonium et à\nforte teneur en azote n’étant pas conformes aux exigences de l’annexe III-1 (alinéas 1.1 à 1.6) (*) ou III-2 (**) du règlement européen\nn° 2003/2003 du Parlement européen et du Conseil du 13 octobre 2003 relatif aux engrais ou à la norme française équivalente NF U\n42-001-1.\nCette rubrique s’applique :\n- aux matières rejetées ou écartées au cours du processus de fabrication, au nitrate d’ammonium et aux mélanges à base de nitrate\nd’ammonium, aux engrais simples à base de nitrate d’ammonium et aux engrais composés à base de nitrate d’ammonium qui sont ou\nont été renvoyés par l’utilisateur final à un fabricant, à une installation de stockage temporaire ou à une usine de retraitement pour subir\nun nouveau processus, un recyclage ou un traitement en vue de pouvoir être utilisés sans danger, parce qu’ils ne satisfaisaient plus\naux prescriptions des rubriques 4701, 4702 II et 4702-III ;\n- aux engrais simples à base de nitrate d’ammonium dans lesquels la teneur en azote due au nitrate d’ammonium est supérieure à\n28 % qui ne satisfont pas aux exigences de l’annexe III-1 (alinéas 1.1 à 1.6) (*) ;\n- aux engrais visés dans les rubriques 4702-I, 2ème alinéa, 4702-II qui ne satisfont pas aux exigences de l’annexe III-2 (**).\nLa quantité totale susceptible d’être présente dans l’installation étant supérieure ou égale à 10 t \n(*) Annexe III-1 relative aux caractéristiques et limites de l’engrais simple à base de nitrate d’ammonium et à forte teneur en azote du\nrèglement européen n° 2003/2003.\n(**) Annexe III-2 relative à l’essai de détonabilité décrit dans la section 3 (méthode 1, point 3) et la section 4 de l’annexe III du règlement\neuropéen n° 2003/2003.\nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Solide comburant 3 ; irritation oculaire 2 (composant de référence, non produit hors spécification)"
+      ],
+      "hazards": [
+        "H272",
+        "H319"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "À examiner en priorité : vérifier le classement comburant ou explosible du produit réel selon CLP et les rubriques 4200–4499 (R. 511-11 II b). La seule désignation de la rubrique ne suffit pas.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Produit hors spécification : caractériser le lot et sa dégradation."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Produit hors spécification : caractériser le lot et sa dégradation. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4705",
       "title": "Nitrate de potassium et engrais composés (sous forme de comprimés ou de granulés)",
-      "cas": [],
+      "cas": [
+        "7757-79-1"
+      ],
       "scope": "Nitrate de Potassium et engrais composés à base de nitrate de potassium (sous forme de comprimés ou de granulés) qui présentent\nles mêmes propriétés dangereuses que le nitrate de potassium pur.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 000 t \n2. Supérieure ou égale à 1 250 t mais inférieure à 5 000 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 000 t\nQuantité seuil haut au sens de l’article R. 511-10 : 10 000 t",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Solide comburant 3 (nitrate de potassium de référence)"
+      ],
+      "hazards": [
+        "H272"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "À examiner en priorité : vérifier le classement comburant ou explosible du produit réel selon CLP et les rubriques 4200–4499 (R. 511-11 II b). La seule désignation de la rubrique ne suffit pas.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Granulés/comprimés et composition du mélange."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Granulés/comprimés et composition du mélange. CAS indicatif du composant nitrate de potassium : 7757-79-1. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4706",
       "title": "Nitrate de potassium et engrais composés (sous forme de cristaux)",
-      "cas": [],
+      "cas": [
+        "7757-79-1"
+      ],
       "scope": "Nitrate de Potassium et engrais composés à base de nitrate de potassium (sous forme de cristaux) qui présentent les mêmes propriétés\ndangereuses que le nitrate de potassium pur.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 1 250 t \n2. Supérieure ou égale à 500 t mais inférieure à 1 250 t \nQuantité seuil bas au sens de l’article R. 511-10 : 1 250 t\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Solide comburant 3 (nitrate de potassium de référence)"
+      ],
+      "hazards": [
+        "H272"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "À examiner en priorité : vérifier le classement comburant ou explosible du produit réel selon CLP et les rubriques 4200–4499 (R. 511-11 II b). La seule désignation de la rubrique ne suffit pas.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Cristaux et composition du mélange."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Cristaux et composition du mélange. CAS indicatif du composant nitrate de potassium : 7757-79-1. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4707",
@@ -110,20 +153,34 @@
         "1303-28-2"
       ],
       "scope": "Pentoxyde d’arsenic, acide (V) arsénique et/ou ses sels (numéro CAS 1303-28-2).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 1 t \n2. Supérieure ou égale à 50 kg mais inférieure à 1 t \nQuantité seuil bas au sens de l’article R. 511-10 : 1 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Carc. 1A ; Acute Tox. 3 (orale, inhalation, minimum) ; Aquatic Acute 1 / Chronic 1"
+      ],
+      "hazards": [
+        "H350",
+        "H331",
+        "H301",
+        "H400",
+        "H410"
+      ],
+      "pictograms": [
+        "SGH06",
+        "SGH08",
+        "SGH09"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "À examiner en priorité : H400/H410 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4708",
@@ -132,20 +189,35 @@
         "1327-53-3"
       ],
       "scope": "Trioxyde d’arsenic, acide (III) arsénieux et/ou ses sels (numéro CAS 1327-53-3).\nLa quantité susceptible d’être présente dans l’installation étant supérieure ou égale à 1 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 0,1 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 2 (orale, minimum) ; cancérogénicité ; corrosion cutanée ; Aquatic Acute 1 / Chronic 1"
+      ],
+      "hazards": [
+        "H350",
+        "H300",
+        "H314",
+        "H400",
+        "H410"
+      ],
+      "pictograms": [
+        "SGH05",
+        "SGH06",
+        "SGH08",
+        "SGH09"
+      ],
+      "sa": "À examiner en priorité : H300 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "À examiner en priorité : H400/H410 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4709",
@@ -155,9 +227,7 @@
       ],
       "scope": "Brome (numéro CAS 7726-95-6).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 20 t \n2. Supérieure ou égale à 2 t mais inférieure à 20 t \nQuantité seuil bas au sens de l’article R. 511-10 : 20 t\nQuantité seuil haut au sens de l’article R. 511-10 : 100 t",
       "classification": [
-        "Acute Tox. 2 (inhalation, minimum)",
-        "Skin Corr. 1A",
-        "Aquatic Acute 1"
+        "Acute Tox. 2 (inhalation, minimum) ; Skin Corr. 1A ; Aquatic Acute 1"
       ],
       "hazards": [
         "H330",
@@ -169,18 +239,20 @@
         "SGH06",
         "SGH09"
       ],
-      "sa": "Recommandé : H330, toxicité aiguë inhalation catégorie 2 (R. 511-11 II a).",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Recommandé : H400, danger aquatique aigu 1 (R. 511-11 II c).",
-      "status": "Référence INRS FT 27 — actualité CLP à confirmer",
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "À examiner en priorité : H400 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
         "https://echa.europa.eu/regulations/clp/classification",
-        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_27&section=reglementation"
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_27&section=reglementation",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4710",
@@ -189,40 +261,131 @@
         "7782-50-5"
       ],
       "scope": "Chlore (numéro CAS 7782-50-5).\nLa quantité totale susceptible d’être présente dans l’installation étant\n1. Supérieure ou égale à 500 kg \n2. Supérieure ou égale à 100 kg mais inférieure à 500 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 25 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Ox. Gas 1 ; Acute Tox. 3 (inhalation, minimum) ; Skin Irrit. 2 ; Eye Irrit. 2 ; STOT SE 3 ; Aquatic Acute 1"
+      ],
+      "hazards": [
+        "H270",
+        "H315",
+        "H319",
+        "H331",
+        "H335",
+        "H400"
+      ],
+      "pictograms": [
+        "SGH03",
+        "SGH06",
+        "SGH09"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H270 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "À examiner en priorité : H400 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_51"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4711",
       "title": "Composés de nickel",
-      "cas": [],
+      "cas": [
+        "1313-99-1",
+        "12035-36-8",
+        "16812-54-7",
+        "11113-75-0",
+        "1314-04-1",
+        "12035-72-2",
+        "12035-71-1",
+        "1314-06-3"
+      ],
       "scope": "Composés de nickel sous forme pulvérulente inhalable : monoxyde de nickel, dioxyde de nickel, sulfure de nickel, disulfure de trinickel,\ntrioxyde de dinickel.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 kg \n2. Supérieure ou égale à 10 kg mais inférieure à 200 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 1 t",
-      "classification": [],
+      "classification": [
+        "Références individuelles historiques (guide INERIS 2020) — non applicables indistinctement à toute la rubrique."
+      ],
       "hazards": [],
       "pictograms": [],
       "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
       "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
       "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "status": "Rubrique collective — données par substance, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque composé de nickel et sa forme physique."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque composé de nickel et sa forme physique. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification.",
+      "variants": [
+        {
+          "name": "Monoxyde de nickel",
+          "cas": "1313-99-1",
+          "hazards": [
+            "H350i",
+            "H372",
+            "H317",
+            "H413"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "Dioxyde de nickel",
+          "cas": "12035-36-8",
+          "hazards": [
+            "H350i",
+            "H372",
+            "H317",
+            "H413"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "Sulfure de nickel",
+          "cas": "16812-54-7 / 11113-75-0 / 1314-04-1",
+          "hazards": [
+            "H350i",
+            "H341",
+            "H372",
+            "H317",
+            "H400",
+            "H410"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables."
+        },
+        {
+          "name": "Disulfure de trinickel",
+          "cas": "12035-72-2 / 12035-71-1",
+          "hazards": [
+            "H350i",
+            "H341",
+            "H372",
+            "H317",
+            "H400",
+            "H410"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables."
+        },
+        {
+          "name": "Trioxyde de dinickel",
+          "cas": "1314-06-3",
+          "hazards": [
+            "H350i",
+            "H372",
+            "H317",
+            "H413"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        }
+      ]
     },
     {
       "code": "4712",
@@ -231,20 +394,39 @@
         "151-56-4"
       ],
       "scope": "Éthylèneimine (numéro CAS 151-56-4).\nLa quantité susceptible d’être présente dans l’installation étant supérieure ou égale à 200 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 20 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Flam. Liq. 2 ; toxicité aiguë (orale, cutanée, inhalation) ; cancérogénicité ; mutagénicité ; corrosion cutanée ; Aquatic Chronic 2"
+      ],
+      "hazards": [
+        "H225",
+        "H350",
+        "H340",
+        "H330",
+        "H310",
+        "H300",
+        "H314",
+        "H411"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH05",
+        "SGH06",
+        "SGH08",
+        "SGH09"
+      ],
+      "sa": "À examiner en priorité : H310/H330/H300 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H225 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "À examiner en priorité : H411 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4713",
@@ -253,20 +435,33 @@
         "7782-41-4"
       ],
       "scope": "Fluor (numéro CAS 7782-41-4).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 10 t \n2. Supérieure ou égale à 100 kg mais inférieure à 10 t \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 20 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Ox. Gas 1 ; Skin Corr. 1A ; Acute Tox. 2 (inhalation, minimum)"
+      ],
+      "hazards": [
+        "H270",
+        "H314",
+        "H330"
+      ],
+      "pictograms": [
+        "SGH03",
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H270 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_203"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4714",
@@ -275,20 +470,37 @@
         "50-00-0"
       ],
       "scope": "Formaldéhyde (concentration > 90 %) (numéro CAS 50-00-0).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 100 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 4 (orale) ; Acute Tox. 2 (inhalation) ; Skin Corr. 1B ; Skin Sens. 1A ; Muta. 2 ; Carc. 1B (solution ≥25 %, INRS)"
+      ],
+      "hazards": [
+        "H302",
+        "H314",
+        "H317",
+        "H330",
+        "H341",
+        "H350",
+        "EUH071"
+      ],
+      "pictograms": [
+        "SGH05",
+        "SGH06",
+        "SGH08"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_7&section=reglementation"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. La référence INRS concerne le formaldéhyde en solution ≥25 %. Vérifier la concentration réglementaire de 4714, les ETA, limites spécifiques et éventuel méthanol. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4715",
@@ -297,20 +509,28 @@
         "1333-74-0"
       ],
       "scope": "Hydrogène (numéro CAS 1333-74-0).\nLa quantité susceptible d’être présente dans l’installation terrestre étant :\n1. Supérieure ou égale à 1 t \n2. Supérieure ou égale à 100 kg mais inférieure à 1 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t\nUne installation est considérée comme terrestre dès lors qu’elle n’est pas en mer, sauf si elle est située dans les limites administratives\nd’un port maritime.",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Gaz inflammable (cat. 1 ; sous-catégorie à vérifier)"
+      ],
+      "hazards": [
+        "H220"
+      ],
+      "pictograms": [
+        "SGH02"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "À examiner en priorité : H220 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4716",
@@ -319,60 +539,116 @@
         "7647-01-0"
       ],
       "scope": "Chlorure d’hydrogène (gaz liquéfié) (numéro CAS 7647-01-0).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 1 t \n2. Supérieure ou égale à 200 kg mais inférieure à 1 t \nQuantité seuil bas au sens de l’article R. 511-10 : 25 t\nQuantité seuil haut au sens de l’article R. 511-10 : 250 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 3 (inhalation, minimum) ; corrosion cutanée (gaz anhydre)"
+      ],
+      "hazards": [
+        "H331",
+        "H314"
+      ],
+      "pictograms": [
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_13"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4717",
       "title": "Plombs alkyls",
-      "cas": [],
+      "cas": [
+        "78-00-2",
+        "75-74-1"
+      ],
       "scope": "Plombs alkyls.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 500 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
-      "classification": [],
+      "classification": [
+        "Références individuelles historiques (guide INERIS 2020) — non applicables indistinctement à toute la rubrique."
+      ],
       "hazards": [],
       "pictograms": [],
       "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
       "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
       "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "status": "Rubrique collective — données par substance, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque composé alkylé du plomb."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque composé alkylé du plomb. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification.",
+      "variants": [
+        {
+          "name": "Plomb tétraéthyle",
+          "cas": "78-00-2",
+          "hazards": [
+            "H300",
+            "H310",
+            "H330",
+            "H360",
+            "H373",
+            "H400",
+            "H410"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H300, H310, H330) ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables."
+        },
+        {
+          "name": "Plomb tétraméthyle",
+          "cas": "75-74-1",
+          "hazards": [
+            "H300",
+            "H310",
+            "H330",
+            "H360",
+            "H373",
+            "H400",
+            "H410",
+            "H226"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H300, H310, H330) ; Sb : examiner H226 ; Sc : examiner H400, H410. FDS et ATP indispensables."
+        }
+      ]
     },
     {
       "code": "4718",
       "title": "Gaz inflammables liquéfiés de catégorie 1 et 2",
       "cas": [],
       "scope": "Gaz inflammables liquéfiés de catégorie 1 et 2 (y compris GPL) et gaz naturel (y compris biogaz affiné, lorsqu’il a été traité\nconformément aux normes applicables en matière de biogaz purifié et affiné, en assurant une qualité équivalente à celle du gaz naturel,\ny compris pour ce qui est de la teneur en méthane, et qu’il a une teneur maximale de 1 % en oxygène).\nLa quantité totale susceptible d’être présente dans les installations(*) y compris dans les cavités souterraines (strates naturelles,\naquifères, cavités salines et mines désaffectées, hors gaz naturellement présent avant exploitation de l’installation) étant :\n1. Pour le stockage en récipients à pression transportables :\na. Supérieure ou égale à 35 t \nb. Supérieure ou égale à 6 t mais inférieure à 35 t \n2. Pour les autres installations :\na. Supérieure ou égale à 50 t \nb. Supérieure ou égale à 6 t mais inférieure à 50 t \nQuantité seuil bas au sens de l’article R. 511-10 (à l’exclusion des stations de compression connexes aux canalisations de transport) :\n50 t\nQuantité seuil haut au sens de l’article R. 511-10 (à l’exclusion des stations de compression connexes aux canalisations de transport) :\n200 t\n(*) Une station d’interconnexion d’un réseau de transport de gaz n’est pas considérée comme une installation classée au titre la rubrique\n4718",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Gaz inflammables cat. 1 ou 2 selon produit"
+      ],
+      "hazards": [
+        "H220",
+        "H221"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Recommandé si le gaz relève effectivement des catégories inflammables visées par la rubrique : danger physique, R. 511-11 II b. Confirmer sur la FDS.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "À examiner en priorité : H220 ou H221 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Critère réglementaire — classification du produit à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque gaz et vérifier sa catégorie d’inflammabilité."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque gaz et vérifier sa catégorie d’inflammabilité. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4719",
@@ -381,20 +657,29 @@
         "74-86-2"
       ],
       "scope": "Acétylène (numéro CAS 74-86-2).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 1 t \n2. Supérieure ou égale à 250 kg mais inférieure à 1 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Gaz inflammable catégorie 1 ; instabilité chimique à vérifier"
+      ],
+      "hazards": [
+        "H220"
+      ],
+      "pictograms": [
+        "SGH02"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "À examiner en priorité : H220 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_212"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4720",
@@ -403,20 +688,41 @@
         "75-21-8"
       ],
       "scope": "Oxyde d’éthylène (numéro CAS 75-21-8).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 500 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Gaz inflammable ; toxicité aiguë orale et inhalation cat. 3 ; corrosion cutanée ; STOT SE 3 ; mutagénicité, cancérogénicité, toxicité répétée et reproduction"
+      ],
+      "hazards": [
+        "H220",
+        "H301",
+        "H314",
+        "H331",
+        "H335",
+        "H336",
+        "H340",
+        "H350",
+        "H372",
+        "H360Fd"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH05",
+        "SGH06",
+        "SGH08"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H220 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4721",
@@ -425,20 +731,38 @@
         "75-56-9"
       ],
       "scope": "Oxyde de propylène (numéro CAS 75-56-9).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 500 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Flam. Liq. 1 ; Acute Tox. 4 orale / 3 cutanée et inhalation ; Eye Irrit. 2 ; STOT SE 3 ; Muta. 1B ; cancérogénicité"
+      ],
+      "hazards": [
+        "H224",
+        "H302",
+        "H311",
+        "H319",
+        "H331",
+        "H335",
+        "H340",
+        "H350"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH06",
+        "SGH08"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H224 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_328"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4722",
@@ -448,9 +772,7 @@
       ],
       "scope": "Méthanol (numéro CAS 67-56-1).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 50 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t",
       "classification": [
-        "Flam. Liq. 2",
-        "Acute Tox. 3 (orale, cutanée, inhalation)",
-        "STOT SE 1"
+        "Flam. Liq. 2 ; Acute Tox. 3 (orale, cutanée, inhalation) ; STOT SE 1"
       ],
       "hazards": [
         "H225",
@@ -464,19 +786,21 @@
         "SGH06",
         "SGH08"
       ],
-      "sa": "Recommandé : toxicité aiguë par inhalation catégorie 3 et STOT SE 1 (H331, H370).",
-      "sb": "Recommandé : liquide inflammable catégorie 2 (H225).",
-      "sc": "Non établi : aucune classe aquatique dans la classification de référence renseignée ; vérifier la classification complète de la FDS selon R. 511-11 II c.",
-      "status": "Référence historique CLP 2018 — actualité à confirmer",
+      "sa": "À examiner en priorité : H331/H370 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H225 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R0669",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
         "https://echa.europa.eu/regulations/clp/classification",
-        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_5&section=reglementation"
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_5&section=reglementation",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68"
       ],
-      "conditions": "Méthanol : vérifier la concentration, les limites spécifiques et la classification de la FDS. Ne pas extrapoler aux mélanges."
+      "conditions": "Méthanol : vérifier la concentration, les limites spécifiques et la classification de la FDS. Ne pas extrapoler aux mélanges. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4723",
@@ -485,20 +809,34 @@
         "101-14-4"
       ],
       "scope": "4,4-méthylène-bis (2-chloraniline) et/ou ses sels, sous forme pulvérulente (numéro CAS 101-14-4 )\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 2 kg \n2. Supérieure ou égale à 100 g mais inférieure à 2 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 0,01 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Carc. 1B ; Acute Tox. 4 orale (minimum) ; Aquatic Acute 1 / Chronic 1"
+      ],
+      "hazards": [
+        "H350",
+        "H302",
+        "H400",
+        "H410"
+      ],
+      "pictograms": [
+        "SGH07",
+        "SGH08",
+        "SGH09"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "À examiner en priorité : H400/H410 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_292"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4724",
@@ -507,20 +845,41 @@
         "624-83-9"
       ],
       "scope": "Isocyanate de méthyle (numéro CAS 624-83-9).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 30 kg \n2. Supérieure ou égale à 1,5 kg mais inférieure à 30 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 0,15 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Flam. Liq. 2 ; Acute Tox. 2 inhalation / 3 orale et cutanée (minimum) ; sensibilisation respiratoire et cutanée ; toxicité reproduction ; irritations et lésions oculaires"
+      ],
+      "hazards": [
+        "H225",
+        "H361d",
+        "H330",
+        "H311",
+        "H301",
+        "H334",
+        "H317",
+        "H335",
+        "H315",
+        "H318"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH05",
+        "SGH06",
+        "SGH08"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H225 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_162"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4725",
@@ -529,43 +888,69 @@
         "7782-44-7"
       ],
       "scope": "Oxygène (numéro CAS 7782-44-7).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 t \n2. Supérieure ou égale à 2 t mais inférieure à 200 t \nQuantité seuil bas au sens de l’article R. 511-10 : 200 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Ox. Gas 1"
+      ],
+      "hazards": [
+        "H270"
+      ],
+      "pictograms": [
+        "SGH03"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "À examiner en priorité : H270 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4726",
       "title": "2,4-diisocyanate de toluène",
       "cas": [
         "584-84-9",
-        "91-08-7"
+        "91-08-7",
+        "26471-62-5"
       ],
       "scope": "2,4-diisocyanate de toluène (numéro CAS 584-84-9) ou 2,6-diisocyanate de toluène (numéro CAS 91-08-7).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 10 t \n2. Supérieure ou égale à 500 kg mais inférieure à 10 t \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 100 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 2 inhalation (minimum) ; Skin Irrit. 2 ; Eye Irrit. 2 ; sensibilisation ; STOT SE 3 ; Carc. 2 ; Aquatic Chronic 3"
+      ],
+      "hazards": [
+        "H315",
+        "H317",
+        "H319",
+        "H330",
+        "H334",
+        "H335",
+        "H351",
+        "H412"
+      ],
+      "pictograms": [
+        "SGH06",
+        "SGH08"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_46"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. 2,4-TDI = 584-84-9 ; 2,6-TDI = 91-08-7 ; mélange = 26471-62-5 (note C). Vérifier le champ réglementaire. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4727",
@@ -575,24 +960,31 @@
       ],
       "scope": "Dichlorure de carbonyle (phosgène) (numéro CAS 75-44-5).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 300 kg \n2. Supérieure ou égale à 60 kg mais inférieure à 300 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 0,3 t\nQuantité seuil haut au sens de l’article R. 511-10 : 0,75 t",
       "classification": [
-        "Acute Tox. (inhalation) — voir classification minimum INRS"
+        "Acute Tox. 2 inhalation (minimum) ; corrosion cutanée"
       ],
       "hazards": [
-        "H330"
+        "H330",
+        "H314"
       ],
-      "pictograms": [],
-      "sa": "Recommandé : H330, toxicité aiguë par inhalation (R. 511-11 II a).",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Référence INRS FT 72 — partielle, actualité à confirmer",
+      "pictograms": [
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
         "https://echa.europa.eu/regulations/clp/classification",
-        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_72&section=reglementation"
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_72&section=reglementation",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_72"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4728",
@@ -601,20 +993,36 @@
         "7784-42-1"
       ],
       "scope": "Arsine (trihydrure d’arsenic) (numéro CAS 7784-42-1).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 kg \n2. Supérieure ou égale à 10 kg mais inférieure à 200 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 0,2 t\nQuantité seuil haut au sens de l’article R. 511-10 : 1 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Gaz inflammable ; Acute Tox. 2 inhalation (minimum) ; STOT RE 2 (minimum) ; Aquatic Acute 1 / Chronic 1"
+      ],
+      "hazards": [
+        "H220",
+        "H330",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH06",
+        "SGH08",
+        "SGH09"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H220 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "À examiner en priorité : H400/H410 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_53"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4729",
@@ -623,20 +1031,35 @@
         "7803-51-2"
       ],
       "scope": "Phosphine (trihydrure de phosphore) (numéro CAS 7803-51-2).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 kg \n2. Supérieure ou égale à 10 kg mais inférieure à 200 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 0,2 t\nQuantité seuil haut au sens de l’article R. 511-10 : 1 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Gaz inflammable ; Acute Tox. 2 inhalation (minimum) ; corrosion cutanée ; Aquatic Acute 1"
+      ],
+      "hazards": [
+        "H220",
+        "H314",
+        "H330",
+        "H400"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH05",
+        "SGH06",
+        "SGH09"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H220 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "À examiner en priorité : H400 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_179"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4730",
@@ -645,20 +1068,33 @@
         "10545-99-0"
       ],
       "scope": "Dichlorure de soufre (numéro CAS 10545-99-0).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 kg \n2. Supérieure ou égale à 10 kg mais inférieure à 200 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 1 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Corrosion cutanée ; STOT SE 3 ; Aquatic Acute 1 ; réaction violente avec l’eau"
+      ],
+      "hazards": [
+        "H314",
+        "H335",
+        "H400",
+        "EUH014"
+      ],
+      "pictograms": [
+        "SGH05",
+        "SGH07",
+        "SGH09"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "EUH014 relève des autres dangers (O1) et ne suffit pas à lui seul pour Sb ; vérifier les classes physiques P pertinentes.",
+      "sc": "À examiner en priorité : H400 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4731",
@@ -667,20 +1103,30 @@
         "7446-11-9"
       ],
       "scope": "Trioxyde de soufre (numéro CAS 7446-11-9).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 2 t \n2. Supérieure ou égale à 200 kg mais inférieure à 2 t \nQuantité seuil bas au sens de l’article R. 511-10 : 15 t\nQuantité seuil haut au sens de l’article R. 511-10 : 75 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "STOT SE 3 ; corrosion cutanée (données indicatives)"
+      ],
+      "hazards": [
+        "H335",
+        "H314"
+      ],
+      "pictograms": [
+        "SGH05",
+        "SGH07"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4732",
@@ -693,34 +1139,264 @@
       "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
       "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
       "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "status": "Classification non unique — produit/congénère et FDS nécessaires",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier les congénères et appliquer les équivalents toxiques réglementaires."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier les congénères et appliquer les équivalents toxiques réglementaires. Aucune classification globale attribuable : identifier le produit ou congénère, la composition et la classification effective."
     },
     {
       "code": "4733",
       "title": "Cancérogènes",
-      "cas": [],
+      "cas": [
+        "92-67-1",
+        "98-07-7",
+        "92-87-5",
+        "542-88-1",
+        "107-30-2",
+        "106-93-4",
+        "64-67-5",
+        "77-78-1",
+        "79-44-7",
+        "96-12-8",
+        "540-73-8",
+        "62-75-9",
+        "680-31-9",
+        "302-01-2",
+        "91-59-8",
+        "92-93-3",
+        "1120-71-4"
+      ],
       "scope": "Cancérogènes spécifiques suivants ou les mélanges contenant les cancérogènes suivants en concentration supérieure à 5 % en poids :\n4-aminobiphényle et/ou ses sels, benzotrichlorure, benzidine et/ou ses sels, oxyde de bis-(chlorométhyle), oxyde de chlorométhyle et\nde méthyle, 1,2-dibromoéthane, sulfate de diéthyle, sulfate de diméthyle, chlorure de diméthylcarbamoyle, 1,2-dibromo-3-\nchloropropane, 1,2-diméthylhydrazine, diméthylnitrosamine, triamide hexaméthylphosphorique, hydrazine, 2-naphthylamine et/ou ses\nsels, 4 nitrodiphényle et 1,3-propanesultone.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 400 kg \n2. Supérieure ou égale à 1 kg mais inférieure à 400 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 0,5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 t",
-      "classification": [],
+      "classification": [
+        "Références individuelles historiques (guide INERIS 2020) — non applicables indistinctement à toute la rubrique."
+      ],
       "hazards": [],
       "pictograms": [],
       "sa": "Conditionnel : la cancérogénicité seule ne relève pas des catégories Seveso santé. Vérifier les autres classes (toxicité aiguë pertinente, STOT SE 1), R. 511-11 II a.",
       "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
       "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "status": "Rubrique collective — données par substance, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=69",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier individuellement les cancérogènes désignés et leurs concentrations ; H350 seul ne déclenche pas Sa."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier individuellement les cancérogènes désignés et leurs concentrations ; H350 seul ne déclenche pas Sa. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification.",
+      "variants": [
+        {
+          "name": "4-aminobiphényle",
+          "cas": "92-67-1",
+          "hazards": [
+            "H350",
+            "H302"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "Benzotrichlorure",
+          "cas": "98-07-7",
+          "hazards": [
+            "H302",
+            "H315",
+            "H318",
+            "H331",
+            "H350",
+            "H335"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "Benzidine",
+          "cas": "92-87-5",
+          "hazards": [
+            "H350",
+            "H302",
+            "H400",
+            "H410"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables."
+        },
+        {
+          "name": "Oxyde de bis-(chlorométhyle)",
+          "cas": "542-88-1",
+          "hazards": [
+            "H225",
+            "H350",
+            "H330",
+            "H311",
+            "H302"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : examiner H225 ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "Oxyde de chlorométhyle et de méthyle",
+          "cas": "107-30-2",
+          "hazards": [
+            "H225",
+            "H302",
+            "H312",
+            "H332",
+            "H350"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : examiner H225 ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "1,2-dibromoéthane",
+          "cas": "106-93-4",
+          "hazards": [
+            "H350",
+            "H331",
+            "H311",
+            "H301",
+            "H319",
+            "H335",
+            "H315",
+            "H411"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+        },
+        {
+          "name": "Sulfate de diéthyle",
+          "cas": "64-67-5",
+          "hazards": [
+            "H350",
+            "H340",
+            "H332",
+            "H312",
+            "H302",
+            "H314"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "Sulfate de diméthyle",
+          "cas": "77-78-1",
+          "hazards": [
+            "H350",
+            "H341",
+            "H330",
+            "H301",
+            "H314",
+            "H317"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "Chlorure de diméthylcarbamoyle",
+          "cas": "79-44-7",
+          "hazards": [
+            "H350",
+            "H331",
+            "H302",
+            "H319",
+            "H335",
+            "H315"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "1,2-dibromo-3-chloropropane",
+          "cas": "96-12-8",
+          "hazards": [
+            "H350",
+            "H340",
+            "H360F",
+            "H301",
+            "H373",
+            "H412"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "1,2-diméthylhydrazine",
+          "cas": "540-73-8",
+          "hazards": [
+            "H350",
+            "H331",
+            "H311",
+            "H301",
+            "H411"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+        },
+        {
+          "name": "Diméthylnitrosamine",
+          "cas": "62-75-9",
+          "hazards": [
+            "H350",
+            "H330",
+            "H301",
+            "H372",
+            "H411"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+        },
+        {
+          "name": "Triamide hexaméthylphosphorique",
+          "cas": "680-31-9",
+          "hazards": [
+            "H350",
+            "H340"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        },
+        {
+          "name": "Hydrazine",
+          "cas": "302-01-2",
+          "hazards": [
+            "H226",
+            "H350",
+            "H331",
+            "H311",
+            "H301",
+            "H314",
+            "H317",
+            "H400",
+            "H410"
+          ],
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : examiner H226 ; Sc : examiner H400, H410. FDS et ATP indispensables."
+        },
+        {
+          "name": "2-naphtylamine",
+          "cas": "91-59-8",
+          "hazards": [
+            "H350",
+            "H302",
+            "H411"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+        },
+        {
+          "name": "4-nitrodiphényle",
+          "cas": "92-93-3",
+          "hazards": [
+            "H350",
+            "H411"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+        },
+        {
+          "name": "1,3-propanesultone",
+          "cas": "1120-71-4",
+          "hazards": [
+            "H350",
+            "H312",
+            "H302"
+          ],
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+        }
+      ]
     },
     {
       "code": "4734",
@@ -733,34 +1409,53 @@
       "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
       "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
       "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "status": "Classification non unique — produit/congénère et FDS nécessaires",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier la catégorie de carburant, le point éclair et la classification du mélange."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier la catégorie de carburant, le point éclair et la classification du mélange. Aucune classification globale attribuable : identifier le produit ou congénère, la composition et la classification effective."
     },
     {
       "code": "4735",
       "title": "Ammoniac",
-      "cas": [],
+      "cas": [
+        "7664-41-7"
+      ],
       "scope": "Ammoniac.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Pour les récipients de capacité unitaire supérieure à 50 kg :\na) Supérieure ou égale à 1,5 t \nb) Supérieure ou égale à 150 kg mais inférieure à 1,5 t \n2. Pour les récipients de capacité unitaire inférieure ou égale à 50 kg :\na) Supérieure ou égale à 5 t \nb) Supérieure ou égale à 150 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 50 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Gaz inflammable catégorie 2 ; Acute Tox. 3 inhalation (minimum) ; corrosion cutanée ; Aquatic Acute 1 (anhydre)"
+      ],
+      "hazards": [
+        "H221",
+        "H331",
+        "H314",
+        "H400"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH05",
+        "SGH06",
+        "SGH09"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H221 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "À examiner en priorité : H400 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_16"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Distinguer ammoniac anhydre et solution ; vérifier le champ de la rubrique."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Distinguer ammoniac anhydre et solution ; vérifier le champ de la rubrique. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Référence ammoniac anhydre ; solution aqueuse à examiner séparément. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4736",
@@ -769,20 +1464,30 @@
         "7637-07-2"
       ],
       "scope": "Trifluorure de bore (numéro CAS 7637-07-2).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 100 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 20 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 2 inhalation (minimum) ; corrosion cutanée"
+      ],
+      "hazards": [
+        "H330",
+        "H314"
+      ],
+      "pictograms": [
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4737",
@@ -791,20 +1496,33 @@
         "7783-06-4"
       ],
       "scope": "Sulfure d’hydrogène (numéro CAS 7783-06-4).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 500 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 20 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Gaz inflammable ; Acute Tox. 2 inhalation (minimum) ; Aquatic Acute 1"
+      ],
+      "hazards": [
+        "H220",
+        "H330",
+        "H400"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH06",
+        "SGH09"
+      ],
+      "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H220 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "À examiner en priorité : H400 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_32"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4738",
@@ -813,20 +1531,33 @@
         "110-89-4"
       ],
       "scope": "Pipéridine (numéro CAS 110-89-4).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 50 t \n2. Supérieure ou égale à 5 t mais inférieure à 50 t \nQuantité seuil bas au sens de l’article R. 511-10 : 50 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Flam. Liq. 2 ; Acute Tox. 3 inhalation et cutanée (minimum) ; corrosion cutanée"
+      ],
+      "hazards": [
+        "H225",
+        "H331",
+        "H311",
+        "H314"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H225 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4739",
@@ -835,20 +1566,31 @@
         "3030-47-5"
       ],
       "scope": "Bis(2-dimethylaminoéthyl)(méthyl)amine (numéro CAS 3030-47-5).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 50 t \n2. Supérieure ou égale à 5 t mais inférieure à 50 t \nQuantité seuil bas au sens de l’article R. 511-10 : 50 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 3 cutanée / 4 orale ; corrosion cutanée"
+      ],
+      "hazards": [
+        "H311",
+        "H302",
+        "H314"
+      ],
+      "pictograms": [
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "H311 (toxicité aiguë cutanée 3) et H302 (orale 4) ne suffisent pas à eux seuls pour Sa ; vérifier notamment la toxicité inhalation et les autres critères H1–H3.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4740",
@@ -857,40 +1599,57 @@
         "5397-31-9"
       ],
       "scope": "3-(2-Ethylhexyloxy)propylamine (numéro CAS 5397-31-9).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 50 t \n2. Supérieure ou égale à 5 t mais inférieure à 50 t \nQuantité seuil bas au sens de l’article R. 511-10 : 50 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 4 orale / 3 cutanée ; corrosion cutanée"
+      ],
+      "hazards": [
+        "H302",
+        "H311",
+        "H314"
+      ],
+      "pictograms": [
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "H311 (toxicité aiguë cutanée 3) et H302 (orale 4) ne suffisent pas à eux seuls pour Sa ; vérifier notamment la toxicité inhalation et les autres critères H1–H3.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4741",
       "title": "Les mélanges d’hypochlorite de sodium",
       "cas": [],
       "scope": "Les mélanges d’hypochlorite de sodium classés dans la catégorie de toxicité aquatique aiguë 1 [H400] contenant moins de 5 % de\nchlore actif et non classés dans aucune des autres classes, catégories et mentions de danger visées dans les autres rubriques pour\nautant que le mélange en l’absence d’hypochlorite de sodium ne serait pas classé dans la catégorie de toxicité aiguë 1 [H400].\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 t \n2. Supérieure ou égale à 20 t mais inférieure à 200 t \nQuantité seuil bas au sens de l’article R. 511-10 : 200 t\nQuantité seuil haut au sens de l’article R. 511-10 : 500 t",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Aquatic Acute 1 (critère réglementaire du mélange)"
+      ],
+      "hazards": [
+        "H400"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "À vérifier en priorité : appliquer les conditions particulières de la rubrique et la classification aquatique du mélange, R. 511-11 II c.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Le champ de la rubrique impose l’absence des autres classifications Seveso pertinentes ; si elles existent, revoir l’affectation à 4741. Ne signifie pas absence de tout danger.",
+      "sb": "Le champ de la rubrique impose l’absence des autres classifications Seveso pertinentes ; si elles existent, revoir l’affectation à 4741. Ne signifie pas absence de tout danger.",
+      "sc": "À examiner en priorité : H400 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Critère réglementaire — classification du produit à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Vérifier chlore actif et conditions spécifiques de classification environnementale."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Vérifier chlore actif et conditions spécifiques de classification environnementale. Hypochlorite de sodium : CAS du composant 7681-52-9 ; le mélange n’a pas de CAS unique. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4742",
@@ -899,20 +1658,37 @@
         "107-10-8"
       ],
       "scope": "Propylamine (numéro CAS 107-10-8) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique 4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Flam. Liq. 2 ; corrosif métaux ; toxicité aiguë orale 4, cutanée et inhalation 3 ; corrosion cutanée ; STOT SE 3 ; lésions oculaires"
+      ],
+      "hazards": [
+        "H225",
+        "H290",
+        "H302",
+        "H311",
+        "H331",
+        "H314",
+        "H318",
+        "H335"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H225 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4743",
@@ -921,20 +1697,37 @@
         "1663-39-4"
       ],
       "scope": "Acrylate de tert-butyl (numéro CAS 1663-39-4) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique\n4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 t \n2. Supérieure ou égale à 20 t mais inférieure à 200 t \nQuantité seuil bas au sens de l’article R. 511-10 : 200 t\nQuantité seuil haut au sens de l’article R. 511-10 : 500 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Flam. Liq. 2 ; Acute Tox. 4 ; STOT SE 3 ; Skin Irrit. 2 ; sensibilisation cutanée ; Aquatic Chronic 2"
+      ],
+      "hazards": [
+        "H225",
+        "H332",
+        "H312",
+        "H302",
+        "H335",
+        "H315",
+        "H317",
+        "H411"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH07",
+        "SGH09"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "À examiner en priorité : H225 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "À examiner en priorité : H411 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4744",
@@ -943,20 +1736,32 @@
         "16529-56-9"
       ],
       "scope": "2-méthyl-3-butènenitrile (numéro CAS 16529-56-9) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique\n4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Liquide inflammable 2 ou 3 selon classification ; toxicité aiguë 3 ; mutagénicité et cancérogénicité signalées (indicatif)"
+      ],
+      "hazards": [
+        "H225",
+        "H226",
+        "H301",
+        "H311",
+        "H331",
+        "H340",
+        "H350"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H225 ou H226 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. H225 et H226 représentent des alternatives, pas des mentions simultanées. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4745",
@@ -965,20 +1770,33 @@
         "533-74-4"
       ],
       "scope": "Tétrahydro-3,5-diméthyl-1,3,5,thiadiazine-2-thione (dazomet) (Numéro CAS 533-74-4) (sauf lorsque cette substance est exploitée dans\nles conditions prévues à la rubrique 4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 100 t \n2. Supérieure ou égale à 10 t mais inférieure à 100 t \nQuantité seuil bas au sens de l’article R. 511-10 : 100 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 4 orale ; Eye Irrit. 2 ; Aquatic Acute 1 / Chronic 1 (historique, révision à vérifier)"
+      ],
+      "hazards": [
+        "H302",
+        "H319",
+        "H400",
+        "H410"
+      ],
+      "pictograms": [
+        "SGH07",
+        "SGH09"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "À examiner en priorité : H400/H410 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_307"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. La fiche INRS 2015 et le guide 2020 ne suffisent pas à établir la classification applicable en 2026 ; vérifier les ATP ultérieures. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4746",
@@ -987,20 +1805,37 @@
         "96-33-3"
       ],
       "scope": "Acrylate de méthyle (numéro CAS 96-33-3) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique 4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Flam. Liq. 2 ; Acute Tox. 4 ; Eye Irrit. 2 ; STOT SE 3 ; Skin Irrit. 2 ; Skin Sens. 1"
+      ],
+      "hazards": [
+        "H225",
+        "H332",
+        "H312",
+        "H302",
+        "H319",
+        "H335",
+        "H315",
+        "H317"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH07"
+      ],
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "À examiner en priorité : H225 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71",
+        "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_181"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4747",
@@ -1009,20 +1844,35 @@
         "108-99-6"
       ],
       "scope": "3-Méthylpyridine (numéro CAS 108-99-6) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique 4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Liquide inflammable (catégorie à confirmer, incohérence dans le guide) ; Acute Tox. 4 orale / 3 cutanée et inhalation ; corrosion cutanée"
+      ],
+      "hazards": [
+        "H225",
+        "H302",
+        "H311",
+        "H314",
+        "H318",
+        "H331"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH05",
+        "SGH06"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "À examiner en priorité : H225 (à confirmer) dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4748",
@@ -1031,20 +1881,33 @@
         "109-70-6"
       ],
       "scope": "1-bromo-3-chloropropane (numéro CAS 109-70-6) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique\n4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
-      "classification": [],
-      "hazards": [],
-      "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "classification": [
+        "Acute Tox. 4 orale / 3 inhalation ; STOT SE 3 ; Muta. 2 ; Aquatic Chronic 3"
+      ],
+      "hazards": [
+        "H302",
+        "H331",
+        "H335",
+        "H341",
+        "H412"
+      ],
+      "pictograms": [
+        "SGH06",
+        "SGH08"
+      ],
+      "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification indicative — non harmonisée selon guide 2020, actualité à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4749",
@@ -1053,40 +1916,54 @@
         "7790-98-9"
       ],
       "scope": "Perchlorate d’ammonium (numéro CAS 7790-98-9).\nLa quantité susceptible d’être présente dans l’installation étant supérieure ou égale à 500 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 10 t",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Explosible division 1.1 OU solide comburant 1 selon granulométrie/entrée CLP ; ne pas cumuler ces classifications par défaut"
+      ],
+      "hazards": [
+        "H201",
+        "H271"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "À examiner en priorité : H201 ou H271 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Classification de référence — harmonisée selon source, ATP à contrôler",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. H201 : entrée particules contenant ≥80 % de particules de 0 à 30 µm ; vérifier l’entrée CLP exacte et la granulométrie. H271 : autre classification de référence, à confirmer. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     },
     {
       "code": "4755",
       "title": "Alcools de bouche d’origine agricole",
       "cas": [],
       "scope": "Alcools de bouche d’origine agricole et leurs constituants (distillats, infusions, alcool éthylique d’origine agricole, extraits et arômes)\nprésentant des propriétés équivalentes aux substances classées dans les catégories 2 ou 3 des liquides inflammables.\n1. La quantité susceptible d’être présente étant supérieure ou égale à 5 000 t \n2. Dans les autres cas et lorsque le titre alcoométrique volumique est supérieur à 40 % : la quantité susceptible d’être présente étant :\na) Supérieure ou égale à 500 m³ \nb) Supérieure ou égale à 50 m³ \nQuantité seuil bas au sens de l’article R. 511-10 : 5 000 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 000 t",
-      "classification": [],
-      "hazards": [],
+      "classification": [
+        "Propriétés équivalentes à Flam. Liq. 2 ou 3 (critère de rubrique)"
+      ],
+      "hazards": [
+        "H225",
+        "H226"
+      ],
       "pictograms": [],
-      "sa": "Conditionnel : retenir si la classification du produit relève des rubriques 4100–4199 (notamment toxicité aiguë pertinente ou STOT SE 1). R. 511-11 II a ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "sb": "Conditionnel : retenir si la classification et les conditions physiques relèvent des rubriques 4200–4499. R. 511-11 II b ; vérifier la FDS, sections 2 et 9. Aucun cumul déduit du seul pictogramme.",
-      "sc": "Conditionnel : retenir si la classification relève des rubriques 4500–4599 (danger aquatique aigu 1 ou chronique 1/2). R. 511-11 II c ; vérifier la FDS, section 2. Aucune exclusion présumée.",
-      "status": "Conseils conditionnels — CLP à vérifier",
+      "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "sb": "À examiner en priorité : H225 ou H226 selon conditions dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
+      "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
+      "status": "Critère réglementaire — classification du produit à vérifier",
       "sources": [
         "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
         "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
         "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32012L0018",
-        "https://echa.europa.eu/regulations/clp/classification"
+        "https://echa.europa.eu/regulations/clp/classification",
+        "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
+        "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Vérifier titre alcoométrique, point éclair et conditions de stockage."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Vérifier titre alcoométrique, point éclair et conditions de stockage. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable."
     }
   ]
 }

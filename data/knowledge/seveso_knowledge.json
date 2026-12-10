@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "date": "2026-12-10",
   "records": [
     {
@@ -17,7 +17,10 @@
         "H272",
         "H319"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH03",
+        "SGH07"
+      ],
       "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
       "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -30,9 +33,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Teneur en azote, combustibles, concentration et température de solution. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Teneur en azote, combustibles, concentration et température de solution. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4702",
@@ -48,7 +52,10 @@
         "H272",
         "H319"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH03",
+        "SGH07"
+      ],
       "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
       "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -61,9 +68,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Composition des engrais et résultats des essais réglementaires. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Composition des engrais et résultats des essais réglementaires. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4703",
@@ -79,7 +87,10 @@
         "H272",
         "H319"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH03",
+        "SGH07"
+      ],
       "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
       "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -92,9 +103,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Produit hors spécification : caractériser le lot et sa dégradation. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Produit hors spécification : caractériser le lot et sa dégradation. CAS indicatif du composant nitrate d’ammonium : 6484-52-2 (pas un identifiant unique du produit). Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4705",
@@ -109,7 +121,9 @@
       "hazards": [
         "H272"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH03"
+      ],
       "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
       "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -122,9 +136,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Granulés/comprimés et composition du mélange. CAS indicatif du composant nitrate de potassium : 7757-79-1. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Granulés/comprimés et composition du mélange. CAS indicatif du composant nitrate de potassium : 7757-79-1. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4706",
@@ -139,7 +154,9 @@
       "hazards": [
         "H272"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH03"
+      ],
       "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
       "sb": "H272 (solide comburant 3) du composant de référence justifie Sb si le produit réel conserve cette classification ; vérifier aussi les autres dangers physiques.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -152,9 +169,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Cristaux et composition du mélange. CAS indicatif du composant nitrate de potassium : 7757-79-1. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Cristaux et composition du mélange. CAS indicatif du composant nitrate de potassium : 7757-79-1. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4707",
@@ -190,9 +208,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4708",
@@ -229,9 +248,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4709",
@@ -266,9 +286,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4710",
@@ -291,6 +312,7 @@
       "pictograms": [
         "SGH03",
         "SGH06",
+        "SGH07",
         "SGH09"
       ],
       "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -306,9 +328,13 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_51",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4711",
@@ -342,9 +368,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=66",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque composé de nickel et sa forme physique. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification.",
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque composé de nickel et sa forme physique. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
       "variants": [
         {
           "name": "Monoxyde de nickel",
@@ -355,7 +382,11 @@
             "H317",
             "H413"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "Dioxyde de nickel",
@@ -366,7 +397,11 @@
             "H317",
             "H413"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "Sulfure de nickel",
@@ -379,7 +414,12 @@
             "H400",
             "H410"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "Disulfure de trinickel",
@@ -392,7 +432,12 @@
             "H400",
             "H410"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "Trioxyde de dinickel",
@@ -403,7 +448,11 @@
             "H317",
             "H413"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08"
+          ]
         }
       ]
     },
@@ -446,9 +495,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4713",
@@ -483,9 +533,13 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_203",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4714",
@@ -509,6 +563,7 @@
       "pictograms": [
         "SGH05",
         "SGH06",
+        "SGH07",
         "SGH08"
       ],
       "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -524,9 +579,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_7&section=reglementation",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. La référence INRS concerne le formaldéhyde en solution ≥25 %. Vérifier la concentration réglementaire de 4714, les ETA, limites spécifiques et éventuel méthanol. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. La référence INRS concerne le formaldéhyde en solution ≥25 %. Vérifier la concentration réglementaire de 4714, les ETA, limites spécifiques et éventuel méthanol. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4715",
@@ -556,9 +612,13 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4716",
@@ -591,9 +651,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_13",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4717",
@@ -620,9 +681,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque composé alkylé du plomb. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification.",
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque composé alkylé du plomb. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
       "variants": [
         {
           "name": "Plomb tétraéthyle",
@@ -636,7 +698,12 @@
             "H400",
             "H410"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H300, H310, H330) ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H300, H310, H330) ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH06",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "Plomb tétraméthyle",
@@ -651,7 +718,13 @@
             "H410",
             "H226"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H300, H310, H330) ; Sb : examiner H226 ; Sc : examiner H400, H410. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H300, H310, H330) ; Sb : examiner H226 ; Sc : examiner H400, H410. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH02",
+            "SGH06",
+            "SGH08",
+            "SGH09"
+          ]
         }
       ]
     },
@@ -667,7 +740,9 @@
         "H220",
         "H221"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH02"
+      ],
       "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
       "sb": "À examiner en priorité : H220 ou H221 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -680,9 +755,13 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque gaz et vérifier sa catégorie d’inflammabilité. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier chaque gaz et vérifier sa catégorie d’inflammabilité. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4719",
@@ -713,9 +792,13 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_212",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4720",
@@ -743,6 +826,7 @@
         "SGH02",
         "SGH05",
         "SGH06",
+        "SGH07",
         "SGH08"
       ],
       "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -758,9 +842,13 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=67",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4721",
@@ -785,6 +873,7 @@
       "pictograms": [
         "SGH02",
         "SGH06",
+        "SGH07",
         "SGH08"
       ],
       "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -800,9 +889,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_328",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4722",
@@ -840,9 +930,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Méthanol : vérifier la concentration, les limites spécifiques et la classification de la FDS. Ne pas extrapoler aux mélanges. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Méthanol : vérifier la concentration, les limites spécifiques et la classification de la FDS. Ne pas extrapoler aux mélanges. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4723",
@@ -878,9 +969,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_292",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4724",
@@ -908,6 +1000,7 @@
         "SGH02",
         "SGH05",
         "SGH06",
+        "SGH07",
         "SGH08"
       ],
       "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -923,9 +1016,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_162",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4725",
@@ -955,9 +1049,13 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4726",
@@ -983,6 +1081,7 @@
       ],
       "pictograms": [
         "SGH06",
+        "SGH07",
         "SGH08"
       ],
       "sa": "À examiner en priorité : H330 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -998,9 +1097,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_46",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. 2,4-TDI = 584-84-9 ; 2,6-TDI = 91-08-7 ; mélange = 26471-62-5 (note C). Vérifier le champ réglementaire. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. 2,4-TDI = 584-84-9 ; 2,6-TDI = 91-08-7 ; mélange = 26471-62-5 (note C). Vérifier le champ réglementaire. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4727",
@@ -1034,9 +1134,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_72",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4728",
@@ -1074,9 +1175,13 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_53",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4729",
@@ -1113,9 +1218,13 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_179",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4730",
@@ -1150,9 +1259,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4731",
@@ -1184,9 +1294,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4732",
@@ -1208,7 +1319,8 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=68",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
       "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier les congénères et appliquer les équivalents toxiques réglementaires. Aucune classification globale attribuable : identifier le produit ou congénère, la composition et la classification effective. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
     },
@@ -1254,9 +1366,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=69",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier individuellement les cancérogènes désignés et leurs concentrations ; H350 seul ne déclenche pas Sa. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification.",
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier individuellement les cancérogènes désignés et leurs concentrations ; H350 seul ne déclenche pas Sa. Ne pas agréger les mentions de substances distinctes. Les sels et mélanges exigent leur propre classification. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
       "variants": [
         {
           "name": "4-aminobiphényle",
@@ -1265,7 +1378,11 @@
             "H350",
             "H302"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "Benzotrichlorure",
@@ -1278,7 +1395,13 @@
             "H350",
             "H335"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH05",
+            "SGH06",
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "Benzidine",
@@ -1289,7 +1412,12 @@
             "H400",
             "H410"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H400, H410. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "Oxyde de bis-(chlorométhyle)",
@@ -1301,7 +1429,13 @@
             "H311",
             "H302"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : examiner H225 ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : examiner H225 ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH02",
+            "SGH06",
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "Oxyde de chlorométhyle et de méthyle",
@@ -1313,7 +1447,12 @@
             "H332",
             "H350"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : examiner H225 ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : examiner H225 ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH02",
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "1,2-dibromoéthane",
@@ -1328,7 +1467,13 @@
             "H315",
             "H411"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH06",
+            "SGH07",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "Sulfate de diéthyle",
@@ -1341,7 +1486,12 @@
             "H302",
             "H314"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH05",
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "Sulfate de diméthyle",
@@ -1354,7 +1504,13 @@
             "H314",
             "H317"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH05",
+            "SGH06",
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "Chlorure de diméthylcarbamoyle",
@@ -1367,7 +1523,12 @@
             "H335",
             "H315"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH06",
+            "SGH07",
+            "SGH08"
+          ]
         },
         {
           "name": "1,2-dibromo-3-chloropropane",
@@ -1380,7 +1541,11 @@
             "H373",
             "H412"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH06",
+            "SGH08"
+          ]
         },
         {
           "name": "1,2-diméthylhydrazine",
@@ -1392,7 +1557,12 @@
             "H301",
             "H411"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH06",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "Diméthylnitrosamine",
@@ -1404,7 +1574,12 @@
             "H372",
             "H411"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H330) ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH06",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "Triamide hexaméthylphosphorique",
@@ -1413,7 +1588,10 @@
             "H350",
             "H340"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH08"
+          ]
         },
         {
           "name": "Hydrazine",
@@ -1429,7 +1607,15 @@
             "H400",
             "H410"
           ],
-          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : examiner H226 ; Sc : examiner H400, H410. FDS et ATP indispensables."
+          "advice": "Sa : examiner toxicité aiguë pertinente (H331) ; Sb : examiner H226 ; Sc : examiner H400, H410. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH02",
+            "SGH05",
+            "SGH06",
+            "SGH07",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "2-naphtylamine",
@@ -1439,7 +1625,12 @@
             "H302",
             "H411"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "4-nitrodiphényle",
@@ -1448,7 +1639,11 @@
             "H350",
             "H411"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : examiner H411. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH08",
+            "SGH09"
+          ]
         },
         {
           "name": "1,3-propanesultone",
@@ -1458,7 +1653,11 @@
             "H312",
             "H302"
           ],
-          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables."
+          "advice": "Sa : vérifier les critères H1–H3, CMR seul insuffisant ; Sb : vérifier les critères P ; Sc : vérifier les critères E. FDS et ATP indispensables.",
+          "pictograms": [
+            "SGH07",
+            "SGH08"
+          ]
         }
       ]
     },
@@ -1482,7 +1681,8 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
       "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Identifier la catégorie de carburant, le point éclair et la classification du mélange. Aucune classification globale attribuable : identifier le produit ou congénère, la composition et la classification effective. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
     },
@@ -1521,9 +1721,13 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_16",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Distinguer ammoniac anhydre et solution ; vérifier le champ de la rubrique. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Référence ammoniac anhydre ; solution aqueuse à examiner séparément. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Distinguer ammoniac anhydre et solution ; vérifier le champ de la rubrique. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Référence ammoniac anhydre ; solution aqueuse à examiner séparément. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4736",
@@ -1555,9 +1759,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4737",
@@ -1592,9 +1797,13 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_32",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Gaz : SGH04 et H280/H281 selon conditionnement (note U le cas échéant) ; pas de cumul Sb sur ce seul critère. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. SGH04 est éventuellement applicable selon le conditionnement et la classification des gaz sous pression ; vérifier H280/H281 sur la FDS. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives.",
+      "conditionalPictograms": [
+        "SGH04"
+      ]
     },
     {
       "code": "4738",
@@ -1629,9 +1838,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4739",
@@ -1650,7 +1860,8 @@
       ],
       "pictograms": [
         "SGH05",
-        "SGH06"
+        "SGH06",
+        "SGH07"
       ],
       "sa": "H311 (toxicité aiguë cutanée 3) et H302 (orale 4) ne suffisent pas à eux seuls pour Sa ; vérifier notamment la toxicité inhalation et les autres critères H1–H3.",
       "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -1664,9 +1875,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4740",
@@ -1685,7 +1897,8 @@
       ],
       "pictograms": [
         "SGH05",
-        "SGH06"
+        "SGH06",
+        "SGH07"
       ],
       "sa": "H311 (toxicité aiguë cutanée 3) et H302 (orale 4) ne suffisent pas à eux seuls pour Sa ; vérifier notamment la toxicité inhalation et les autres critères H1–H3.",
       "sb": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -1699,9 +1912,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4741",
@@ -1714,7 +1928,9 @@
       "hazards": [
         "H400"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH09"
+      ],
       "sa": "Le champ de la rubrique impose l’absence des autres classifications Seveso pertinentes ; si elles existent, revoir l’affectation à 4741. Ne signifie pas absence de tout danger.",
       "sb": "Le champ de la rubrique impose l’absence des autres classifications Seveso pertinentes ; si elles existent, revoir l’affectation à 4741. Ne signifie pas absence de tout danger.",
       "sc": "À examiner en priorité : H400 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -1727,9 +1943,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Vérifier chlore actif et conditions spécifiques de classification environnementale. Hypochlorite de sodium : CAS du composant 7681-52-9 ; le mélange n’a pas de CAS unique. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Vérifier chlore actif et conditions spécifiques de classification environnementale. Hypochlorite de sodium : CAS du composant 7681-52-9 ; le mélange n’a pas de CAS unique. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4742",
@@ -1754,7 +1971,8 @@
       "pictograms": [
         "SGH02",
         "SGH05",
-        "SGH06"
+        "SGH06",
+        "SGH07"
       ],
       "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
       "sb": "À examiner en priorité : H225 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -1768,9 +1986,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4743",
@@ -1809,9 +2028,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4744",
@@ -1832,7 +2052,11 @@
         "H340",
         "H350"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH02",
+        "SGH06",
+        "SGH08"
+      ],
       "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
       "sb": "À examiner en priorité : H225 ou H226 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -1845,9 +2069,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=70",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. H225 et H226 représentent des alternatives, pas des mentions simultanées. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. H225 et H226 représentent des alternatives, pas des mentions simultanées. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4745",
@@ -1882,9 +2107,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_307",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. La fiche INRS 2015 et le guide 2020 ne suffisent pas à établir la classification applicable en 2026 ; vérifier les ATP ultérieures. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. La fiche INRS 2015 et le guide 2020 ne suffisent pas à établir la classification applicable en 2026 ; vérifier les ATP ultérieures. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4746",
@@ -1923,9 +2149,10 @@
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71",
         "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_181",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4747",
@@ -1948,7 +2175,8 @@
       "pictograms": [
         "SGH02",
         "SGH05",
-        "SGH06"
+        "SGH06",
+        "SGH07"
       ],
       "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
       "sb": "À examiner en priorité : H225 (à confirmer) dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -1962,9 +2190,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4748",
@@ -1985,6 +2214,7 @@
       ],
       "pictograms": [
         "SGH06",
+        "SGH07",
         "SGH08"
       ],
       "sa": "À examiner en priorité : H331 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
@@ -1999,9 +2229,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4749",
@@ -2017,7 +2248,10 @@
         "H201",
         "H271"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH01",
+        "SGH03"
+      ],
       "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
       "sb": "À examiner en priorité : H201 ou H271 dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -2030,9 +2264,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. H201 : entrée particules contenant ≥80 % de particules de 0 à 30 µm ; vérifier l’entrée CLP exacte et la granulométrie. H271 : autre classification de référence, à confirmer. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Confirmer identité, pureté, concentration, forme physique et classification applicable au produit réel. H201 : entrée particules contenant ≥80 % de particules de 0 à 30 µm ; vérifier l’entrée CLP exacte et la granulométrie. H271 : autre classification de référence, à confirmer. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     },
     {
       "code": "4755",
@@ -2046,7 +2281,9 @@
         "H225",
         "H226"
       ],
-      "pictograms": [],
+      "pictograms": [
+        "SGH02"
+      ],
       "sa": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
       "sb": "À examiner en priorité : H225 ou H226 selon conditions dans la classification de référence ; confirmer le critère de cumul sur la FDS du produit et R. 511-11.",
       "sc": "Aucun critère de cette famille identifié dans les données de référence ci-dessus ; données non exhaustives, vérifier la FDS et R. 511-11. Ne pas interpréter comme absence de danger.",
@@ -2059,9 +2296,10 @@
         "https://aida.ineris.fr/thematiques/47xx-substances-melanges-nommement-designes",
         "https://www.ineris.fr/sites/default/files/contribution/Documents/Guide%20technique%20-%20MAJ%202020_0.pdf#page=71",
         "https://clp-info.ineris.fr/adaptations-au-progres-technique-atp",
-        "https://unece.org/labels-ghs"
+        "https://unece.org/labels-ghs",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1272"
       ],
-      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Vérifier titre alcoométrique, point éclair et conditions de stockage. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification."
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel. Vérifier titre alcoométrique, point éclair et conditions de stockage. Les pictogrammes éventuellement affichés sont des indications déduites des mentions de référence, non une étiquette CLP validée. Vérification des ATP et de la FDS indispensable. Vérification des ATP applicables et de la FDS requise ; date de la base distincte de la date de validation de la classification. Les pictogrammes associés aux mentions H sont indicatifs ; vérifier les règles de priorité de l’article 26 du CLP et les catégories alternatives."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "date": "2026-12-10",
   "chapters": [
     {
@@ -426,6 +426,364 @@
           "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj"
         }
       ]
+    }
+  ],
+  "glossary": [
+    {
+      "title": "ICPE",
+      "body": "Installation classée pour la protection de l’environnement : installation relevant des critères de la nomenclature."
+    },
+    {
+      "title": "A",
+      "body": "Autorisation : régime impliquant une instruction administrative et des prescriptions adaptées."
+    },
+    {
+      "title": "D",
+      "body": "Déclaration : régime déclaratif soumis aux prescriptions applicables."
+    },
+    {
+      "title": "DC",
+      "body": "Déclaration avec contrôle périodique par un organisme agréé."
+    },
+    {
+      "title": "E",
+      "body": "Enregistrement : régime d’autorisation simplifiée fondé notamment sur des prescriptions générales."
+    },
+    {
+      "title": "NC",
+      "body": "Non classé au titre des critères examinés ; ne constitue pas un régime administratif."
+    },
+    {
+      "title": "IED",
+      "body": "Directive relative aux émissions industrielles : prévention et réduction intégrées des pollutions."
+    },
+    {
+      "title": "CLP",
+      "body": "Règlement européen relatif à la classification, à l’étiquetage et à l’emballage des substances et mélanges."
+    },
+    {
+      "title": "REACH",
+      "body": "Règlement européen sur l’enregistrement, l’évaluation, l’autorisation et les restrictions des substances chimiques."
+    },
+    {
+      "title": "SGH",
+      "body": "Système général harmonisé de classification et d’étiquetage des produits chimiques élaboré au niveau international."
+    },
+    {
+      "title": "ATP",
+      "body": "Adaptation au progrès technique du règlement CLP."
+    },
+    {
+      "title": "ECHA",
+      "body": "Agence européenne des produits chimiques."
+    },
+    {
+      "title": "DGPR",
+      "body": "Direction générale de la prévention des risques."
+    },
+    {
+      "title": "DREAL",
+      "body": "Direction régionale de l’environnement, de l’aménagement et du logement."
+    },
+    {
+      "title": "DRIEAT",
+      "body": "Direction régionale et interdépartementale de l’environnement, de l’aménagement et des transports en Île-de-France."
+    },
+    {
+      "title": "DEAL",
+      "body": "Direction de l’environnement, de l’aménagement et du logement dans certains territoires ultramarins."
+    },
+    {
+      "title": "CSPRT",
+      "body": "Conseil supérieur de la prévention des risques technologiques."
+    },
+    {
+      "title": "INERIS",
+      "body": "Institut national de l’environnement industriel et des risques."
+    },
+    {
+      "title": "INRS",
+      "body": "Institut national de recherche et de sécurité pour la prévention des accidents du travail et des maladies professionnelles."
+    },
+    {
+      "title": "AIDA",
+      "body": "Portail documentaire de l’INERIS consacré à la réglementation des activités à risques."
+    },
+    {
+      "title": "FDS",
+      "body": "Fiche de données de sécurité : document de communication des dangers et des mesures de prévention."
+    },
+    {
+      "title": "CAS",
+      "body": "Identifiant numérique attribué par Chemical Abstracts Service ; ne constitue pas une classification."
+    },
+    {
+      "title": "Numéro CE",
+      "body": "Identifiant européen de substance utilisé dans certains inventaires réglementaires."
+    },
+    {
+      "title": "Numéro Index",
+      "body": "Identifiant d’une entrée de l’annexe VI du CLP."
+    },
+    {
+      "title": "Mention H",
+      "body": "Mention de danger décrivant la nature et, le cas échéant, le degré du danger."
+    },
+    {
+      "title": "Mention EUH",
+      "body": "Information supplémentaire de danger prévue par le règlement CLP."
+    },
+    {
+      "title": "Mention P",
+      "body": "Conseil de prudence relatif à la prévention, à l’intervention, au stockage ou à l’élimination."
+    },
+    {
+      "title": "Pictogramme",
+      "body": "Symbole graphique de danger ; ne suffit pas à déterminer le cumul Seveso."
+    },
+    {
+      "title": "Mention d’avertissement",
+      "body": "Danger ou Attention selon les règles de priorité du CLP."
+    },
+    {
+      "title": "Classification harmonisée",
+      "body": "Classification juridiquement imposée pour les classes et catégories visées par l’entrée applicable de l’annexe VI."
+    },
+    {
+      "title": "Auto-classification",
+      "body": "Classification déterminée par les acteurs responsables selon les critères CLP pour les dangers non couverts par une classification harmonisée applicable."
+    },
+    {
+      "title": "Classe de danger",
+      "body": "Nature du danger physique, pour la santé ou pour l’environnement."
+    },
+    {
+      "title": "Catégorie de danger",
+      "body": "Subdivision d’une classe selon les critères réglementaires."
+    },
+    {
+      "title": "Substance",
+      "body": "Élément chimique et ses composés au sens des définitions réglementaires, avec les constituants admis par celles-ci."
+    },
+    {
+      "title": "Mélange",
+      "body": "Mélange ou solution composé de deux substances ou davantage."
+    },
+    {
+      "title": "Limite de concentration spécifique",
+      "body": "Concentration à partir de laquelle une classification donnée peut s’appliquer selon les conditions CLP."
+    },
+    {
+      "title": "Facteur M",
+      "body": "Facteur multiplicateur utilisé pour certains calculs de classification des mélanges dangereux pour le milieu aquatique."
+    },
+    {
+      "title": "ETA",
+      "body": "Estimation de la toxicité aiguë utilisée notamment pour la classification des mélanges."
+    },
+    {
+      "title": "STOT",
+      "body": "Toxicité spécifique pour certains organes cibles, après exposition unique ou répétée."
+    },
+    {
+      "title": "CMR",
+      "body": "Cancérogène, mutagène ou toxique pour la reproduction."
+    },
+    {
+      "title": "Toxicité aiguë",
+      "body": "Effets nocifs après une exposition unique ou de courte durée selon les critères applicables."
+    },
+    {
+      "title": "Corrosion cutanée",
+      "body": "Lésion irréversible de la peau selon les critères CLP."
+    },
+    {
+      "title": "Sensibilisation",
+      "body": "Possibilité de provoquer une réponse allergique après exposition."
+    },
+    {
+      "title": "Danger aquatique aigu",
+      "body": "Danger pour les organismes aquatiques lié à une exposition de courte durée."
+    },
+    {
+      "title": "Danger aquatique chronique",
+      "body": "Danger pour les organismes aquatiques lié à une exposition de longue durée."
+    },
+    {
+      "title": "Comburant",
+      "body": "Produit susceptible de provoquer ou d’aggraver un incendie par son caractère oxydant."
+    },
+    {
+      "title": "Inflammabilité",
+      "body": "Aptitude à s’enflammer dans les conditions définies par les critères applicables."
+    },
+    {
+      "title": "Point d’éclair",
+      "body": "Température minimale, dans les conditions d’essai, à laquelle un liquide émet assez de vapeurs pour permettre une inflammation."
+    },
+    {
+      "title": "Gaz sous pression",
+      "body": "Classe CLP liée au conditionnement sous pression ; ne suffit pas à justifier Sb."
+    },
+    {
+      "title": "Seveso III",
+      "body": "Directive 2012/18/UE concernant la maîtrise des dangers liés aux accidents majeurs impliquant des substances dangereuses."
+    },
+    {
+      "title": "Seuil bas",
+      "body": "Quantité ou critère de cumul déterminant le statut seuil bas si aucun critère haut n’est atteint."
+    },
+    {
+      "title": "Seuil haut",
+      "body": "Quantité ou critère de cumul déterminant le statut seuil haut."
+    },
+    {
+      "title": "Sa",
+      "body": "Somme réglementaire des contributions relevant des dangers pour la santé concernés."
+    },
+    {
+      "title": "Sb",
+      "body": "Somme réglementaire des contributions relevant des dangers physiques concernés."
+    },
+    {
+      "title": "Sc",
+      "body": "Somme réglementaire des contributions relevant des dangers pour l’environnement concernés."
+    },
+    {
+      "title": "Dépassement direct",
+      "body": "Comparaison de la quantité agrégée d’une rubrique au seuil réglementaire correspondant."
+    },
+    {
+      "title": "Règle de cumul",
+      "body": "Somme des rapports quantité sur seuil au sein d’une famille et pour un niveau de seuil."
+    },
+    {
+      "title": "Règle des 2 %",
+      "body": "Possibilité conditionnelle de ne pas considérer certaines faibles quantités, uniquement si les conditions réglementaires de localisation et de danger sont satisfaites."
+    },
+    {
+      "title": "Substance nommément désignée",
+      "body": "Substance ou groupe de substances explicitement désigné par une rubrique ou une entrée réglementaire."
+    },
+    {
+      "title": "Rubrique générique",
+      "body": "Rubrique définie par une catégorie de danger ou une activité plutôt que par une substance nommée."
+    },
+    {
+      "title": "Inventaire",
+      "body": "Recensement des substances et mélanges susceptibles d’être présents, avec quantités et classifications."
+    },
+    {
+      "title": "Établissement",
+      "body": "Périmètre relevant d’un exploitant, à apprécier selon la définition applicable à la réglementation examinée."
+    },
+    {
+      "title": "Installation",
+      "body": "Unité ou activité à examiner selon les définitions et critères réglementaires applicables."
+    },
+    {
+      "title": "Exploitant",
+      "body": "Personne responsable de l’exploitation au sens des textes applicables."
+    },
+    {
+      "title": "Accident majeur",
+      "body": "Événement grave lié à un développement incontrôlé impliquant des substances dangereuses et entraînant un danger grave pour la santé ou l’environnement."
+    },
+    {
+      "title": "Effet domino",
+      "body": "Propagation ou aggravation d’un accident du fait de la proximité d’autres installations ou établissements."
+    },
+    {
+      "title": "EDD",
+      "body": "Étude de dangers : analyse des risques accidentels et des mesures de maîtrise."
+    },
+    {
+      "title": "PPAM",
+      "body": "Politique de prévention des accidents majeurs."
+    },
+    {
+      "title": "SGS",
+      "body": "Système de gestion de la sécurité."
+    },
+    {
+      "title": "POI",
+      "body": "Plan d’opération interne : organisation des moyens d’intervention internes à l’établissement."
+    },
+    {
+      "title": "PPI",
+      "body": "Plan particulier d’intervention : dispositif de planification de secours sous responsabilité publique."
+    },
+    {
+      "title": "PPRT",
+      "body": "Plan de prévention des risques technologiques."
+    },
+    {
+      "title": "MMR",
+      "body": "Mesure de maîtrise des risques : dispositif ou organisation contribuant à prévenir ou limiter un accident."
+    },
+    {
+      "title": "Danger",
+      "body": "Propriété intrinsèque susceptible de causer un dommage."
+    },
+    {
+      "title": "Risque",
+      "body": "Combinaison de la probabilité d’un dommage et de sa gravité dans une situation donnée."
+    },
+    {
+      "title": "Gravité",
+      "body": "Importance des conséquences d’un événement."
+    },
+    {
+      "title": "Probabilité",
+      "body": "Mesure de la possibilité de survenue d’un événement dans un cadre défini."
+    },
+    {
+      "title": "Cinétique",
+      "body": "Déroulement temporel d’un phénomène dangereux ou d’un accident."
+    },
+    {
+      "title": "Rayon d’affichage",
+      "body": "Distance utilisée pour certaines formalités de publicité ; ne constitue pas une distance d’effet accidentel."
+    },
+    {
+      "title": "Droits acquis",
+      "body": "Bénéfice éventuel des dispositions d’antériorité, sous réserve des conditions légales."
+    },
+    {
+      "title": "Arrêté préfectoral",
+      "body": "Acte du préfet fixant notamment des prescriptions individuelles applicables à une installation."
+    },
+    {
+      "title": "Prescriptions générales",
+      "body": "Exigences réglementaires applicables à une catégorie d’installations selon les textes concernés."
+    },
+    {
+      "title": "Journal officiel",
+      "body": "Support officiel de publication des textes législatifs et réglementaires."
+    },
+    {
+      "title": "Légifrance",
+      "body": "Service public de diffusion du droit français."
+    },
+    {
+      "title": "EUR-Lex",
+      "body": "Portail d’accès au droit de l’Union européenne."
+    },
+    {
+      "title": "Nomenclature",
+      "body": "Liste réglementaire des rubriques et critères de classement des installations."
+    },
+    {
+      "title": "Rubrique",
+      "body": "Entrée numérotée de la nomenclature précisant un champ et des critères de classement."
+    },
+    {
+      "title": "Veille réglementaire",
+      "body": "Suivi des publications, modifications, dates d’application et dispositions transitoires."
+    },
+    {
+      "title": "ATEX",
+      "body": "Atmosphère explosive : mélange avec l’air de substances inflammables dans lequel la combustion se propage après inflammation."
     }
   ]
 }

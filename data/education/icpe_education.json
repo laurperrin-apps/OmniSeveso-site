@@ -1,0 +1,431 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "date": "2026-12-10",
+  "chapters": [
+    {
+      "id": "purpose",
+      "title": "À quoi sert la nomenclature ?",
+      "subtitle": "Objectifs et fondements juridiques",
+      "icon": "book.open",
+      "items": [
+        {
+          "title": "Une porte d’entrée réglementaire",
+          "body": "La nomenclature identifie les activités et substances susceptibles de présenter des dangers ou inconvénients pour les intérêts protégés par L. 511-1 : voisinage, santé, sécurité, salubrité publiques, agriculture, nature, environnement et autres intérêts énumérés par cet article."
+        },
+        {
+          "title": "Classer une installation",
+          "body": "Comparer les caractéristiques réelles de l’installation aux critères de chaque rubrique permet de déterminer les régimes applicables. Plusieurs rubriques peuvent coexister."
+        },
+        {
+          "title": "Du classement aux obligations",
+          "body": "Le classement oriente vers les procédures administratives et prescriptions applicables. Il ne remplace ni l’analyse des risques ni la lecture des arrêtés ministériels et préfectoraux."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Code de l’environnement - L. 511-1, L. 511-2, R. 511-9",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/"
+        },
+        {
+          "title": "Nomenclature - AIDA",
+          "url": "https://aida.ineris.fr/thematiques/nomenclature-icpe?lien-direct=1"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Plus de deux siècles d’histoire",
+      "subtitle": "De 1810 à 2026",
+      "icon": "clock.arrow.circlepath",
+      "items": [
+        {
+          "title": "1810",
+          "body": "Décret impérial du 15 octobre relatif aux manufactures et ateliers insalubres, incommodes ou dangereux."
+        },
+        {
+          "title": "1917",
+          "body": "Loi du 19 décembre sur les établissements dangereux, insalubres ou incommodes."
+        },
+        {
+          "title": "1953",
+          "body": "Décret n° 53-578 du 20 mai : nomenclature des établissements classés. Ce jalon précède la loi ICPE de 1976."
+        },
+        {
+          "title": "1976",
+          "body": "Loi n° 76-663 du 19 juillet relative aux installations classées pour la protection de l’environnement."
+        },
+        {
+          "title": "1982",
+          "body": "Directive 82/501/CEE, dite Seveso I, sur les risques d’accidents majeurs."
+        },
+        {
+          "title": "1992",
+          "body": "Refonte progressive de la nomenclature, organisée par substances et activités."
+        },
+        {
+          "title": "1996",
+          "body": "Directive 96/82/CE, dite Seveso II."
+        },
+        {
+          "title": "2000",
+          "body": "Codification législative dans le Code de l’environnement."
+        },
+        {
+          "title": "2009",
+          "body": "Ordonnance du 11 juin créant le régime d’enregistrement."
+        },
+        {
+          "title": "2013",
+          "body": "Transposition de la directive IED et création des rubriques 3000."
+        },
+        {
+          "title": "2015",
+          "body": "Application de Seveso III et des rubriques 4000 à compter du 1er juin."
+        },
+        {
+          "title": "2026",
+          "body": "Cinquantenaire de la loi ICPE du 19 juillet 1976."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ministère - cinquantenaire de la loi ICPE",
+          "url": "https://www.ecologie.gouv.fr/presse/cinquantenaire-loi-relative-aux-installations-classees-protection-lenvironnement-icpe"
+        },
+        {
+          "title": "Légifrance - rechercher les textes historiques cités",
+          "url": "https://www.legifrance.gouv.fr/"
+        },
+        {
+          "title": "Directive Seveso III",
+          "url": "https://eur-lex.europa.eu/eli/dir/2012/18/oj"
+        }
+      ]
+    },
+    {
+      "id": "actors",
+      "title": "Les acteurs institutionnels",
+      "subtitle": "Qui élabore, décide et contrôle ?",
+      "icon": "building.columns",
+      "items": [
+        {
+          "title": "1. Ministère et DGPR",
+          "body": "Le ministère chargé des installations classées prépare les évolutions, notamment via la Direction générale de la prévention des risques."
+        },
+        {
+          "title": "2. Consultations",
+          "body": "Le CSPRT rend un avis. Une participation du public intervient lorsque les textes l’exigent."
+        },
+        {
+          "title": "3. Conseil d’État et Gouvernement",
+          "body": "La nomenclature est établie par décret en Conseil d’État, sur rapport du ministre compétent, après avis du CSPRT (L. 511-2)."
+        },
+        {
+          "title": "4. Journal officiel",
+          "body": "Le décret est publié ; ses dispositions s’appliquent aux dates prévues."
+        },
+        {
+          "title": "Expertise et contrôle",
+          "body": "L’INERIS apporte une expertise et diffuse la documentation via AIDA. L’inspection des installations classées, notamment en DREAL, contrôle les installations. Le préfet exerce les compétences administratives prévues par les textes."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Article L. 511-2",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027929811"
+        },
+        {
+          "title": "AIDA",
+          "url": "https://aida.ineris.fr/thematiques/nomenclature-icpe?lien-direct=1"
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": "Structure de la nomenclature",
+      "subtitle": "Les familles 1000 à 4000",
+      "icon": "list.bullet.indent",
+      "items": [
+        {
+          "title": "1000 - Substances",
+          "body": "Rubriques historiques encore applicables à certaines substances et catégories de produits."
+        },
+        {
+          "title": "2000 - Activités",
+          "body": "Activités industrielles, agricoles, entreposage, déchets et autres activités."
+        },
+        {
+          "title": "3000 - IED",
+          "body": "Activités concernées par les dispositions relatives aux émissions industrielles."
+        },
+        {
+          "title": "4000 - Dangers",
+          "body": "Rubriques liées aux dangers des substances et mélanges, notamment les rubriques 47xx nommément désignées. Les seuils de classement ICPE et les seuils Seveso sont à distinguer."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nomenclature - AIDA",
+          "url": "https://aida.ineris.fr/thematiques/nomenclature-icpe?lien-direct=1"
+        },
+        {
+          "title": "Code de l’environnement - R. 511-9",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/"
+        }
+      ]
+    },
+    {
+      "id": "regimes",
+      "title": "Les régimes administratifs",
+      "subtitle": "D, DC, E et A",
+      "icon": "checkmark.seal",
+      "items": [
+        {
+          "title": "D - Déclaration",
+          "body": "Formalité préalable et respect des prescriptions applicables."
+        },
+        {
+          "title": "DC - Déclaration avec contrôle périodique",
+          "body": "Déclaration assortie du contrôle périodique prévu par les textes, réalisé par un organisme agréé, sous réserve des exceptions applicables."
+        },
+        {
+          "title": "E - Enregistrement",
+          "body": "Instruction administrative selon un cadre de prescriptions générales ; un basculement vers l’autorisation est possible dans les conditions légales."
+        },
+        {
+          "title": "A - Autorisation",
+          "body": "Instruction approfondie et décision administrative assortie de prescriptions. Les procédures et études exigibles dépendent du projet."
+        },
+        {
+          "title": "NC - Non classé",
+          "body": "Ce n’est pas un régime administratif. L’absence de classement pour une rubrique ne dispense pas de vérifier les autres rubriques et réglementations."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ministère - régimes ICPE",
+          "url": "https://www.ecologie.gouv.fr/presse/cinquantenaire-loi-relative-aux-installations-classees-protection-lenvironnement-icpe"
+        },
+        {
+          "title": "Code de l’environnement",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Savoir lire une rubrique",
+      "subtitle": "Décryptage et exemples pratiques",
+      "icon": "magnifyingglass",
+      "items": [
+        {
+          "title": "1. Champ d’application",
+          "body": "Lire l’intitulé complet, exclusions, renvois et notes avant de comparer un seuil."
+        },
+        {
+          "title": "2. Critère et unité",
+          "body": "Masse maximale susceptible d’être présente, volume, puissance, surface, capacité de production ou autre critère selon le texte."
+        },
+        {
+          "title": "3. Comparaison",
+          "body": "Respecter strictement les opérateurs : supérieur à, supérieur ou égal à, inférieur à. Exemple fictif : si D s’applique de 10 t incluses à 50 t exclues et A à partir de 50 t, 10 t relève de D et 50 t de A."
+        },
+        {
+          "title": "4. Régime et rayon",
+          "body": "Lire le régime et, lorsque prévu, le rayon d’affichage exprimé en kilomètres. Ce rayon n’est pas une distance d’effet accidentel."
+        },
+        {
+          "title": "5. Seveso",
+          "body": "Vérifier séparément les seuils bas et haut et les trois règles de cumul à l’échelle de l’établissement."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nomenclature officielle - AIDA",
+          "url": "https://aida.ineris.fr/thematiques/nomenclature-icpe?lien-direct=1"
+        },
+        {
+          "title": "Code de l’environnement - R. 511-9 et R. 511-11",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/"
+        }
+      ]
+    },
+    {
+      "id": "relations",
+      "title": "ICPE, IED, CLP et Seveso",
+      "subtitle": "Comprendre leurs articulations",
+      "icon": "point.3.connected.trianglepath.dotted",
+      "items": [
+        {
+          "title": "ICPE",
+          "body": "Cadre français de protection contre les dangers et inconvénients des installations."
+        },
+        {
+          "title": "IED",
+          "body": "Prévention et réduction intégrées des émissions industrielles. Voir les rubriques 3000 et les dispositions applicables."
+        },
+        {
+          "title": "CLP",
+          "body": "Classification, étiquetage et emballage des substances et mélanges. Les classes et catégories de danger contribuent au classement ICPE et Seveso."
+        },
+        {
+          "title": "Seveso",
+          "body": "Prévention des accidents majeurs. Le statut seuil bas ou haut résulte des seuils et cumuls applicables. Il ne se confond pas avec le régime A."
+        },
+        {
+          "title": "Articulation",
+          "body": "Un même établissement peut relever des trois cadres ICPE, IED et Seveso ; le CLP caractérise les dangers des substances et mélanges."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Directive IED",
+          "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj"
+        },
+        {
+          "title": "Règlement CLP",
+          "url": "https://eur-lex.europa.eu/eli/reg/2008/1272/oj"
+        },
+        {
+          "title": "Directive Seveso III",
+          "url": "https://eur-lex.europa.eu/eli/dir/2012/18/oj"
+        },
+        {
+          "title": "Code de l’environnement",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/"
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Les évolutions réglementaires",
+      "subtitle": "Décrets, veille et droits acquis",
+      "icon": "arrow.triangle.2.circlepath",
+      "items": [
+        {
+          "title": "Pourquoi des modifications ?",
+          "body": "Évolutions européennes, classifications CLP, nouvelles activités, retours d’expérience et changements des procédures."
+        },
+        {
+          "title": "Quand appliquer un texte ?",
+          "body": "Distinguer publication, entrée en vigueur, dates d’application et mesures transitoires. Une nouvelle version documentaire ne suffit pas à fixer la date juridique applicable."
+        },
+        {
+          "title": "Droits acquis",
+          "body": "L’article L. 513-1 prévoit sous conditions la poursuite d’exploitation de certaines installations régulièrement mises en service avant un changement de classement. Vérifier les formalités et délais ; il ne s’agit pas d’une exemption générale."
+        },
+        {
+          "title": "Veille",
+          "body": "Identifier les rubriques et inventaires concernés, vérifier les textes officiels puis réexaminer le classement et les obligations."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Code de l’environnement - L. 513-1",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/"
+        },
+        {
+          "title": "AIDA",
+          "url": "https://aida.ineris.fr/thematiques/nomenclature-icpe?lien-direct=1"
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions fréquentes",
+      "subtitle": "Vérifier sa compréhension",
+      "icon": "questionmark.circle",
+      "items": [
+        {
+          "title": "Une installation peut-elle relever de plusieurs rubriques ?",
+          "body": "Oui. Examiner toutes les rubriques pertinentes et leurs exclusions."
+        },
+        {
+          "title": "Une ICPE autorisée est-elle forcément Seveso ?",
+          "body": "Non. Le statut Seveso repose sur des critères distincts."
+        },
+        {
+          "title": "Le pictogramme SGH suffit-il pour choisir un cumul ?",
+          "body": "Non. Il faut examiner les classes, catégories et mentions de danger pertinentes ainsi que les conditions réglementaires."
+        },
+        {
+          "title": "Un seuil est-il une limite de sécurité ?",
+          "body": "Non. Il détermine une conséquence réglementaire, pas une absence de danger en dessous de ce seuil."
+        },
+        {
+          "title": "Une absence de données CLP signifie-t-elle absence de danger ?",
+          "body": "Non. Vérifier la FDS, les classifications et les caractéristiques réelles du produit."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Code de l’environnement",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/"
+        },
+        {
+          "title": "Directive Seveso III",
+          "url": "https://eur-lex.europa.eu/eli/dir/2012/18/oj"
+        },
+        {
+          "title": "Règlement CLP",
+          "url": "https://eur-lex.europa.eu/eli/reg/2008/1272/oj"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources officielles",
+      "subtitle": "Textes et références documentaires",
+      "icon": "books.vertical",
+      "items": [
+        {
+          "title": "Légifrance",
+          "body": "Consulter le Code de l’environnement, ses annexes et les décrets modificatifs dans leur version applicable."
+        },
+        {
+          "title": "AIDA - INERIS",
+          "body": "Consulter la nomenclature et les ressources techniques. Vérifier le texte juridique applicable."
+        },
+        {
+          "title": "EUR-Lex",
+          "body": "Consulter les directives IED et Seveso, le règlement CLP et leurs modifications."
+        },
+        {
+          "title": "Ministère",
+          "body": "Consulter les informations institutionnelles et les bilans. Ce guide pédagogique ne se substitue pas aux textes."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Code de l’environnement",
+          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074220/"
+        },
+        {
+          "title": "AIDA",
+          "url": "https://aida.ineris.fr/thematiques/nomenclature-icpe?lien-direct=1"
+        },
+        {
+          "title": "Ministère",
+          "url": "https://www.ecologie.gouv.fr/presse/cinquantenaire-loi-relative-aux-installations-classees-protection-lenvironnement-icpe"
+        },
+        {
+          "title": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/"
+        },
+        {
+          "title": "Directive Seveso III",
+          "url": "https://eur-lex.europa.eu/eli/dir/2012/18/oj"
+        },
+        {
+          "title": "Règlement CLP",
+          "url": "https://eur-lex.europa.eu/eli/reg/2008/1272/oj"
+        },
+        {
+          "title": "Directive IED",
+          "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj"
+        }
+      ]
+    }
+  ]
+}

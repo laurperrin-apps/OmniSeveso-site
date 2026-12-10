@@ -1,0 +1,975 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "date": "2026-12-10",
+  "records": [
+    {
+      "code": "4701",
+      "title": "Nitrate d’ammonium.",
+      "cas": [],
+      "scope": "Nitrate d’ammonium.\n1. Nitrate d’ammonium et mélanges à base de nitrate d’ammonium dans lesquels la teneur en azote due au nitrate d’ammonium est :\n- comprise entre 24,5 % et 28 % en poids et qui contiennent au plus 0,4 % de substances combustibles ;\n- supérieure à 28 % en poids et qui contiennent au plus 0,2 % de substances combustibles.\nLa quantité totale susceptible d’être présente dans l’installation étant :\na) Supérieure ou égale à 350 t \nb) Supérieure ou égale à 100 t, mais inférieure à 350 t \n2. Solutions chaudes de nitrate d’ammonium dont la concentration en nitrate d’ammonium est supérieure à 80 % en poids.\nLa quantité totale susceptible d’être présente dans l’installation étant :\na) Supérieure ou égale à 350 t \nb) Supérieure ou égale à 100 t, mais inférieure à 350 t \nQuantité seuil bas au sens de l’article R. 511-10 : 350 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 500 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4702",
+      "title": "Engrais solides simples et composés à base de nitrate d’ammonium",
+      "cas": [],
+      "scope": "Engrais solides simples et composés à base de nitrate d’ammonium correspondant aux spécifications du règlement européen\nn° 2003/2003 du Parlement européen et du Conseil du 13 octobre 2003 relatif aux engrais ou à la norme française équivalente NF U\n42-001-1.\nI. – Engrais composés à base de nitrate d’ammonium susceptibles de subir une décomposition auto-entretenue (un engrais composé\ncontient du nitrate d’ammonium avec du phosphate et/ou de la potasse) dans lesquels la teneur en azote due au nitrate d’ammonium\nest :\n- de 15,75 % en poids ou moins sans limitation de teneur en matières combustibles ;\n- comprise entre 15,75 % et 24,5 % en poids et qui soit contiennent au maximum 0,4 % de matières organiques ou combustibles au\ntotal, soit sont conformes aux exigences de l’annexe III-2 (*) du règlement européen.\nCes engrais sont susceptibles de subir une décomposition auto-entretenue selon le test en auge défini dans le cadre de l’Organisation\ndes Nations unies (ONU) (voir Recommandations des Nations unies relatives au transport des marchandises dangereuses : Manual of\nTests and Criteria, partie III, sous-section 38.2).\nII. – Engrais simples et composés solides à base de nitrate d’ammonium (un engrais composé contient du nitrate d’ammonium avec du\nphosphate et/ou de la potasse) qui satisfont aux conditions de l’annexe III-2 (*) du règlement européen et dans lesquels la teneur en\nazote due au nitrate d’ammonium est :\n- supérieure à 24,5 % en poids, sauf pour les mélanges d’engrais simples à base de nitrate d’ammonium avec de la dolomie, du calcaire\net/ou du carbonate de calcium, dont la pureté est d’au moins 90 % ;\n- supérieure à 15,75 % en poids pour les mélanges de nitrate d’ammonium et de sulfate d’ammonium ;\n- supérieure à 28 % en poids pour les mélanges d’engrais simples à base de nitrate d’ammonium avec de la dolomie, du calcaire et/ou\ndu carbonate de calcium, dont la pureté est d’au moins 90 %.\nIII – Mélange d’engrais simples solides à base de nitrate d’ammonium avec de la dolomie, du calcaire et/ou du carbonate de calcium,\ndont la pureté est d’au moins 90 % et dans lesquels la teneur en azote due au nitrate d’ammonium est comprise entre 24,5 % et 28 %\nen poids.\nLa quantité totale d’engrais répondant à au moins un des trois critères I, II ou III ci-dessus susceptible d’être présente dans l’installation\nétant :\na) Supérieure ou égale à 1 250 t \nb) Supérieure ou égale à 500 t, mais inférieure à 1 250 t \nc) Inférieure à 500 t comportant une quantité en vrac d’engrais, dont la teneur en azote due au nitrate d’ammonium est\nsupérieure à 28 % en poids, supérieure ou égale à 250 t \nIV. – Engrais simples et composés solides à base de nitrate d’ammonium ne répondant pas aux critères I, II ou III (engrais simples et\nengrais composés non susceptibles de subir une décomposition auto-entretenue dans lesquels la teneur en azote due au nitrate\nd’ammonium est inférieure à 24,5 %).\nLa quantité totale d’engrais susceptible d’être présente dans l’installation étant supérieure ou égale à 1 250 t \nNota :\n- Concernant les engrais azotés simples et les engrais composés azotés binaires (NP ou NK) ou ternaires (NPK), ne sont à prendre en\ncompte que les engrais à base de nitrates (ex : ammonitrates). En conséquence, les engrais azotés non à base de nitrates (ex : urée)\nne sont pas comptabilisés.\n- L’identification d’un engrais à base de nitrate peut se faire par la mention de l’azote nitrique dans les documents commerciaux.\n(*) Annexe III-2 relative à l’essai de détonabilité décrit dans la section 3 (méthode 1, point 3) et la section 4 de l’annexe III du règlement\neuropéen n° 2003/2003.\nPour les produits classés dans la rubrique 4702-I :\nQuantité seuil bas au sens de l’article R. 511-10 : 5 000 t.\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t.\nPour les produits classés dans la rubrique 4702-II :\nQuantité seuil bas au sens de l’article R. 511-10 : 1 250 t.\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t.\nPour les produits classés dans la rubrique 4702-III :\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t.",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4703",
+      "title": "Nitrate d’ammonium ou d’engrais hors spécification",
+      "cas": [],
+      "scope": "Nitrate d’ammonium : matières hors spécifications ou produits correspondants aux engrais simples à base de nitrate d’ammonium et à\nforte teneur en azote n’étant pas conformes aux exigences de l’annexe III-1 (alinéas 1.1 à 1.6) (*) ou III-2 (**) du règlement européen\nn° 2003/2003 du Parlement européen et du Conseil du 13 octobre 2003 relatif aux engrais ou à la norme française équivalente NF U\n42-001-1.\nCette rubrique s’applique :\n- aux matières rejetées ou écartées au cours du processus de fabrication, au nitrate d’ammonium et aux mélanges à base de nitrate\nd’ammonium, aux engrais simples à base de nitrate d’ammonium et aux engrais composés à base de nitrate d’ammonium qui sont ou\nont été renvoyés par l’utilisateur final à un fabricant, à une installation de stockage temporaire ou à une usine de retraitement pour subir\nun nouveau processus, un recyclage ou un traitement en vue de pouvoir être utilisés sans danger, parce qu’ils ne satisfaisaient plus\naux prescriptions des rubriques 4701, 4702 II et 4702-III ;\n- aux engrais simples à base de nitrate d’ammonium dans lesquels la teneur en azote due au nitrate d’ammonium est supérieure à\n28 % qui ne satisfont pas aux exigences de l’annexe III-1 (alinéas 1.1 à 1.6) (*) ;\n- aux engrais visés dans les rubriques 4702-I, 2ème alinéa, 4702-II qui ne satisfont pas aux exigences de l’annexe III-2 (**).\nLa quantité totale susceptible d’être présente dans l’installation étant supérieure ou égale à 10 t \n(*) Annexe III-1 relative aux caractéristiques et limites de l’engrais simple à base de nitrate d’ammonium et à forte teneur en azote du\nrèglement européen n° 2003/2003.\n(**) Annexe III-2 relative à l’essai de détonabilité décrit dans la section 3 (méthode 1, point 3) et la section 4 de l’annexe III du règlement\neuropéen n° 2003/2003.\nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4705",
+      "title": "Nitrate de potassium et engrais composés (sous forme de comprimés ou de granulés)",
+      "cas": [],
+      "scope": "Nitrate de Potassium et engrais composés à base de nitrate de potassium (sous forme de comprimés ou de granulés) qui présentent\nles mêmes propriétés dangereuses que le nitrate de potassium pur.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 000 t \n2. Supérieure ou égale à 1 250 t mais inférieure à 5 000 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 000 t\nQuantité seuil haut au sens de l’article R. 511-10 : 10 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4706",
+      "title": "Nitrate de potassium et engrais composés (sous forme de cristaux)",
+      "cas": [],
+      "scope": "Nitrate de Potassium et engrais composés à base de nitrate de potassium (sous forme de cristaux) qui présentent les mêmes propriétés\ndangereuses que le nitrate de potassium pur.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 1 250 t \n2. Supérieure ou égale à 500 t mais inférieure à 1 250 t \nQuantité seuil bas au sens de l’article R. 511-10 : 1 250 t\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4707",
+      "title": "Pentoxyde d’arsenic",
+      "cas": [
+        "1303-28-2"
+      ],
+      "scope": "Pentoxyde d’arsenic, acide (V) arsénique et/ou ses sels (numéro CAS 1303-28-2).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 1 t \n2. Supérieure ou égale à 50 kg mais inférieure à 1 t \nQuantité seuil bas au sens de l’article R. 511-10 : 1 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4708",
+      "title": "Trioxyde d’arsenic",
+      "cas": [
+        "1327-53-3"
+      ],
+      "scope": "Trioxyde d’arsenic, acide (III) arsénieux et/ou ses sels (numéro CAS 1327-53-3).\nLa quantité susceptible d’être présente dans l’installation étant supérieure ou égale à 1 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 0,1 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4709",
+      "title": "Brome",
+      "cas": [
+        "7726-95-6"
+      ],
+      "scope": "Brome (numéro CAS 7726-95-6).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 20 t \n2. Supérieure ou égale à 2 t mais inférieure à 20 t \nQuantité seuil bas au sens de l’article R. 511-10 : 20 t\nQuantité seuil haut au sens de l’article R. 511-10 : 100 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4710",
+      "title": "Chlore",
+      "cas": [
+        "7782-50-5"
+      ],
+      "scope": "Chlore (numéro CAS 7782-50-5).\nLa quantité totale susceptible d’être présente dans l’installation étant\n1. Supérieure ou égale à 500 kg \n2. Supérieure ou égale à 100 kg mais inférieure à 500 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 25 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4711",
+      "title": "Composés de nickel",
+      "cas": [],
+      "scope": "Composés de nickel sous forme pulvérulente inhalable : monoxyde de nickel, dioxyde de nickel, sulfure de nickel, disulfure de trinickel,\ntrioxyde de dinickel.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 kg \n2. Supérieure ou égale à 10 kg mais inférieure à 200 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 1 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4712",
+      "title": "Ethylèneimine",
+      "cas": [
+        "151-56-4"
+      ],
+      "scope": "Éthylèneimine (numéro CAS 151-56-4).\nLa quantité susceptible d’être présente dans l’installation étant supérieure ou égale à 200 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 20 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4713",
+      "title": "Fluor",
+      "cas": [
+        "7782-41-4"
+      ],
+      "scope": "Fluor (numéro CAS 7782-41-4).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 10 t \n2. Supérieure ou égale à 100 kg mais inférieure à 10 t \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 20 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4714",
+      "title": "Formaldéhyde",
+      "cas": [
+        "50-00-0"
+      ],
+      "scope": "Formaldéhyde (concentration > 90 %) (numéro CAS 50-00-0).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 100 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4715",
+      "title": "Hydrogène",
+      "cas": [
+        "1333-74-0"
+      ],
+      "scope": "Hydrogène (numéro CAS 1333-74-0).\nLa quantité susceptible d’être présente dans l’installation terrestre étant :\n1. Supérieure ou égale à 1 t \n2. Supérieure ou égale à 100 kg mais inférieure à 1 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t\nUne installation est considérée comme terrestre dès lors qu’elle n’est pas en mer, sauf si elle est située dans les limites administratives\nd’un port maritime.",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4716",
+      "title": "Chlorure d’hydrogène",
+      "cas": [
+        "7647-01-0"
+      ],
+      "scope": "Chlorure d’hydrogène (gaz liquéfié) (numéro CAS 7647-01-0).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 1 t \n2. Supérieure ou égale à 200 kg mais inférieure à 1 t \nQuantité seuil bas au sens de l’article R. 511-10 : 25 t\nQuantité seuil haut au sens de l’article R. 511-10 : 250 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4717",
+      "title": "Plombs alkyls",
+      "cas": [],
+      "scope": "Plombs alkyls.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 500 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4718",
+      "title": "Gaz inflammables liquéfiés de catégorie 1 et 2",
+      "cas": [],
+      "scope": "Gaz inflammables liquéfiés de catégorie 1 et 2 (y compris GPL) et gaz naturel (y compris biogaz affiné, lorsqu’il a été traité\nconformément aux normes applicables en matière de biogaz purifié et affiné, en assurant une qualité équivalente à celle du gaz naturel,\ny compris pour ce qui est de la teneur en méthane, et qu’il a une teneur maximale de 1 % en oxygène).\nLa quantité totale susceptible d’être présente dans les installations(*) y compris dans les cavités souterraines (strates naturelles,\naquifères, cavités salines et mines désaffectées, hors gaz naturellement présent avant exploitation de l’installation) étant :\n1. Pour le stockage en récipients à pression transportables :\na. Supérieure ou égale à 35 t \nb. Supérieure ou égale à 6 t mais inférieure à 35 t \n2. Pour les autres installations :\na. Supérieure ou égale à 50 t \nb. Supérieure ou égale à 6 t mais inférieure à 50 t \nQuantité seuil bas au sens de l’article R. 511-10 (à l’exclusion des stations de compression connexes aux canalisations de transport) :\n50 t\nQuantité seuil haut au sens de l’article R. 511-10 (à l’exclusion des stations de compression connexes aux canalisations de transport) :\n200 t\n(*) Une station d’interconnexion d’un réseau de transport de gaz n’est pas considérée comme une installation classée au titre la rubrique\n4718",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4719",
+      "title": "Acétylène",
+      "cas": [
+        "74-86-2"
+      ],
+      "scope": "Acétylène (numéro CAS 74-86-2).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 1 t \n2. Supérieure ou égale à 250 kg mais inférieure à 1 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4720",
+      "title": "Oxyde d’éthylène",
+      "cas": [
+        "75-21-8"
+      ],
+      "scope": "Oxyde d’éthylène (numéro CAS 75-21-8).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 500 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4721",
+      "title": "Oxyde de propylène",
+      "cas": [
+        "75-56-9"
+      ],
+      "scope": "Oxyde de propylène (numéro CAS 75-56-9).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 500 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4722",
+      "title": "Méthanol",
+      "cas": [
+        "67-56-1"
+      ],
+      "scope": "Méthanol (numéro CAS 67-56-1).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 50 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 5 000 t",
+      "classification": [
+        "Flam. Liq. 2",
+        "Acute Tox. 3 (orale, cutanée, inhalation)",
+        "STOT SE 1"
+      ],
+      "hazards": [
+        "H225",
+        "H301",
+        "H311",
+        "H331",
+        "H370"
+      ],
+      "pictograms": [
+        "SGH02",
+        "SGH06",
+        "SGH08"
+      ],
+      "sa": "Recommandé : toxicité aiguë par inhalation catégorie 3 et STOT SE 1 (H331, H370).",
+      "sb": "Recommandé : liquide inflammable catégorie 2 (H225).",
+      "sc": "Non identifié dans cette classification de référence ; vérifier la FDS.",
+      "status": "Référence historique CLP 2018 — actualité à confirmer",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/",
+        "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R0669"
+      ],
+      "conditions": "Méthanol : vérifier la concentration, les limites spécifiques et la classification de la FDS. Ne pas extrapoler aux mélanges."
+    },
+    {
+      "code": "4723",
+      "title": "4,4-méthylène-bis",
+      "cas": [
+        "101-14-4"
+      ],
+      "scope": "4,4-méthylène-bis (2-chloraniline) et/ou ses sels, sous forme pulvérulente (numéro CAS 101-14-4 )\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 2 kg \n2. Supérieure ou égale à 100 g mais inférieure à 2 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 0,01 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4724",
+      "title": "Isocyanate de méthyle",
+      "cas": [
+        "624-83-9"
+      ],
+      "scope": "Isocyanate de méthyle (numéro CAS 624-83-9).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 30 kg \n2. Supérieure ou égale à 1,5 kg mais inférieure à 30 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 0,15 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4725",
+      "title": "Oxygène",
+      "cas": [
+        "7782-44-7"
+      ],
+      "scope": "Oxygène (numéro CAS 7782-44-7).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 t \n2. Supérieure ou égale à 2 t mais inférieure à 200 t \nQuantité seuil bas au sens de l’article R. 511-10 : 200 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4726",
+      "title": "2,4-diisocyanate de toluène",
+      "cas": [
+        "584-84-9",
+        "91-08-7"
+      ],
+      "scope": "2,4-diisocyanate de toluène (numéro CAS 584-84-9) ou 2,6-diisocyanate de toluène (numéro CAS 91-08-7).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 10 t \n2. Supérieure ou égale à 500 kg mais inférieure à 10 t \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 100 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4727",
+      "title": "Dichlorure de carbonyle (phosgène)",
+      "cas": [
+        "75-44-5"
+      ],
+      "scope": "Dichlorure de carbonyle (phosgène) (numéro CAS 75-44-5).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 300 kg \n2. Supérieure ou égale à 60 kg mais inférieure à 300 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 0,3 t\nQuantité seuil haut au sens de l’article R. 511-10 : 0,75 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4728",
+      "title": "Arsine",
+      "cas": [
+        "7784-42-1"
+      ],
+      "scope": "Arsine (trihydrure d’arsenic) (numéro CAS 7784-42-1).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 kg \n2. Supérieure ou égale à 10 kg mais inférieure à 200 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 0,2 t\nQuantité seuil haut au sens de l’article R. 511-10 : 1 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4729",
+      "title": "Phosphine",
+      "cas": [
+        "7803-51-2"
+      ],
+      "scope": "Phosphine (trihydrure de phosphore) (numéro CAS 7803-51-2).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 kg \n2. Supérieure ou égale à 10 kg mais inférieure à 200 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 0,2 t\nQuantité seuil haut au sens de l’article R. 511-10 : 1 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4730",
+      "title": "Dichlorure de soufre",
+      "cas": [
+        "10545-99-0"
+      ],
+      "scope": "Dichlorure de soufre (numéro CAS 10545-99-0).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 kg \n2. Supérieure ou égale à 10 kg mais inférieure à 200 kg \nQuantité seuil haut au sens de l’article R. 511-10 : 1 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4731",
+      "title": "Trioxyde de soufre",
+      "cas": [
+        "7446-11-9"
+      ],
+      "scope": "Trioxyde de soufre (numéro CAS 7446-11-9).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 2 t \n2. Supérieure ou égale à 200 kg mais inférieure à 2 t \nQuantité seuil bas au sens de l’article R. 511-10 : 15 t\nQuantité seuil haut au sens de l’article R. 511-10 : 75 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4732",
+      "title": "Polychlorodibenzofuranes et polychlorodibenzodioxines",
+      "cas": [],
+      "scope": "Polychlorodibenzofuranes et polychlorodibenzodioxines (y compris TCDD), calculées en équivalent TCDD selon une méthode définie\npar arrêté ministériel.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 g \n2. Supérieure ou égale à 10 g mais inférieure à 200 g \nQuantité seuil haut au sens de l’article R. 511-10 : 0,001 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4733",
+      "title": "Cancérogènes",
+      "cas": [],
+      "scope": "Cancérogènes spécifiques suivants ou les mélanges contenant les cancérogènes suivants en concentration supérieure à 5 % en poids :\n4-aminobiphényle et/ou ses sels, benzotrichlorure, benzidine et/ou ses sels, oxyde de bis-(chlorométhyle), oxyde de chlorométhyle et\nde méthyle, 1,2-dibromoéthane, sulfate de diéthyle, sulfate de diméthyle, chlorure de diméthylcarbamoyle, 1,2-dibromo-3-\nchloropropane, 1,2-diméthylhydrazine, diméthylnitrosamine, triamide hexaméthylphosphorique, hydrazine, 2-naphthylamine et/ou ses\nsels, 4 nitrodiphényle et 1,3-propanesultone.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 400 kg \n2. Supérieure ou égale à 1 kg mais inférieure à 400 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 0,5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4734",
+      "title": "Produits pétroliers spécifiques et carburants de substitution",
+      "cas": [],
+      "scope": "Produits pétroliers spécifiques et carburants de substitution :\nessences et naphtas ; kérosènes (carburants d’aviation compris) ; gazoles (gazole diesel, gazole de chauffage domestique et mélanges\nde gazoles compris) ; fioul lourd ; carburants de substitution pour véhicules, utilisés aux mêmes fins et aux mêmes usages et présentant\ndes propriétés similaires en matière d’inflammabilité et de danger pour l’environnement.\nLa quantité totale susceptible d’être présente dans les installations y compris dans les cavités souterraines étant :\n1. Pour les cavités souterraines et les stockages enterrés :\na) Supérieure ou égale à 2 500 t \nb) Supérieure ou égale à 1 000 t mais inférieure à 2 500 t \nc) Supérieure ou égale à 50 t d’essence ou 250 t au total, mais inférieure à 1 000 t au total \n2. Pour les autres stockages :\na) Supérieure ou égale à 1 000 t \nb) Supérieure ou égale à 100 t d’essence ou 500 t au total, mais inférieure à 1 000 t au total \nc) Supérieure ou égale à 50 t au total, mais inférieure à 100 t d’essence et inférieure à 500 t au total \nQuantité seuil bas au sens de l’article R. 511-10 : 2 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 25 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4735",
+      "title": "Ammoniac",
+      "cas": [],
+      "scope": "Ammoniac.\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Pour les récipients de capacité unitaire supérieure à 50 kg :\na) Supérieure ou égale à 1,5 t \nb) Supérieure ou égale à 150 kg mais inférieure à 1,5 t \n2. Pour les récipients de capacité unitaire inférieure ou égale à 50 kg :\na) Supérieure ou égale à 5 t \nb) Supérieure ou égale à 150 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 50 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4736",
+      "title": "Trifluorure de bore",
+      "cas": [
+        "7637-07-2"
+      ],
+      "scope": "Trifluorure de bore (numéro CAS 7637-07-2).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 100 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 20 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4737",
+      "title": "Sulfure d’hydrogène",
+      "cas": [
+        "7783-06-4"
+      ],
+      "scope": "Sulfure d’hydrogène (numéro CAS 7783-06-4).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 5 t \n2. Supérieure ou égale à 500 kg mais inférieure à 5 t \nQuantité seuil bas au sens de l’article R. 511-10 : 5 t\nQuantité seuil haut au sens de l’article R. 511-10 : 20 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4738",
+      "title": "Pipéridine",
+      "cas": [
+        "110-89-4"
+      ],
+      "scope": "Pipéridine (numéro CAS 110-89-4).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 50 t \n2. Supérieure ou égale à 5 t mais inférieure à 50 t \nQuantité seuil bas au sens de l’article R. 511-10 : 50 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4739",
+      "title": "Bis(2-dimethylaminoéthyl)(méthyl)amine",
+      "cas": [
+        "3030-47-5"
+      ],
+      "scope": "Bis(2-dimethylaminoéthyl)(méthyl)amine (numéro CAS 3030-47-5).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 50 t \n2. Supérieure ou égale à 5 t mais inférieure à 50 t \nQuantité seuil bas au sens de l’article R. 511-10 : 50 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4740",
+      "title": "3-(2-Ethylhexyloxy)propylamine",
+      "cas": [
+        "5397-31-9"
+      ],
+      "scope": "3-(2-Ethylhexyloxy)propylamine (numéro CAS 5397-31-9).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 50 t \n2. Supérieure ou égale à 5 t mais inférieure à 50 t \nQuantité seuil bas au sens de l’article R. 511-10 : 50 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4741",
+      "title": "Les mélanges d’hypochlorite de sodium",
+      "cas": [],
+      "scope": "Les mélanges d’hypochlorite de sodium classés dans la catégorie de toxicité aquatique aiguë 1 [H400] contenant moins de 5 % de\nchlore actif et non classés dans aucune des autres classes, catégories et mentions de danger visées dans les autres rubriques pour\nautant que le mélange en l’absence d’hypochlorite de sodium ne serait pas classé dans la catégorie de toxicité aiguë 1 [H400].\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 t \n2. Supérieure ou égale à 20 t mais inférieure à 200 t \nQuantité seuil bas au sens de l’article R. 511-10 : 200 t\nQuantité seuil haut au sens de l’article R. 511-10 : 500 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4742",
+      "title": "Propylamine",
+      "cas": [
+        "107-10-8"
+      ],
+      "scope": "Propylamine (numéro CAS 107-10-8) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique 4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4743",
+      "title": "Acrylate de tert-butyl",
+      "cas": [
+        "1663-39-4"
+      ],
+      "scope": "Acrylate de tert-butyl (numéro CAS 1663-39-4) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique\n4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 200 t \n2. Supérieure ou égale à 20 t mais inférieure à 200 t \nQuantité seuil bas au sens de l’article R. 511-10 : 200 t\nQuantité seuil haut au sens de l’article R. 511-10 : 500 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4744",
+      "title": "2-méthyl-3-butènenitrile",
+      "cas": [
+        "16529-56-9"
+      ],
+      "scope": "2-méthyl-3-butènenitrile (numéro CAS 16529-56-9) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique\n4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4745",
+      "title": "Tétrahydro-3,5-diméthyl-1,3,5, thiadiazine-2-thione (dazomet)",
+      "cas": [
+        "533-74-4"
+      ],
+      "scope": "Tétrahydro-3,5-diméthyl-1,3,5,thiadiazine-2-thione (dazomet) (Numéro CAS 533-74-4) (sauf lorsque cette substance est exploitée dans\nles conditions prévues à la rubrique 4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 100 t \n2. Supérieure ou égale à 10 t mais inférieure à 100 t \nQuantité seuil bas au sens de l’article R. 511-10 : 100 t\nQuantité seuil haut au sens de l’article R. 511-10 : 200 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4746",
+      "title": "Acrylate de méthyle",
+      "cas": [
+        "96-33-3"
+      ],
+      "scope": "Acrylate de méthyle (numéro CAS 96-33-3) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique 4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4747",
+      "title": "3-Méthylpyridine",
+      "cas": [
+        "108-99-6"
+      ],
+      "scope": "3-Méthylpyridine (numéro CAS 108-99-6) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique 4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4748",
+      "title": "1-bromo-3-chloropropane",
+      "cas": [
+        "109-70-6"
+      ],
+      "scope": "1-bromo-3-chloropropane (numéro CAS 109-70-6) (sauf lorsque cette substance est exploitée dans les conditions prévues à la rubrique\n4330).\nLa quantité susceptible d’être présente dans l’installation étant :\n1. Supérieure ou égale à 500 t \n2. Supérieure ou égale à 100 t mais inférieure à 500 t \nQuantité seuil bas au sens de l’article R. 511-10 : 500 t\nQuantité seuil haut au sens de l’article R. 511-10 : 2 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4749",
+      "title": "Perchlorate d’ammonium",
+      "cas": [
+        "7790-98-9"
+      ],
+      "scope": "Perchlorate d’ammonium (numéro CAS 7790-98-9).\nLa quantité susceptible d’être présente dans l’installation étant supérieure ou égale à 500 kg \nQuantité seuil bas au sens de l’article R. 511-10 : 10 t\nQuantité seuil haut au sens de l’article R. 511-10 : 10 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    },
+    {
+      "code": "4755",
+      "title": "Alcools de bouche d’origine agricole",
+      "cas": [],
+      "scope": "Alcools de bouche d’origine agricole et leurs constituants (distillats, infusions, alcool éthylique d’origine agricole, extraits et arômes)\nprésentant des propriétés équivalentes aux substances classées dans les catégories 2 ou 3 des liquides inflammables.\n1. La quantité susceptible d’être présente étant supérieure ou égale à 5 000 t \n2. Dans les autres cas et lorsque le titre alcoométrique volumique est supérieur à 40 % : la quantité susceptible d’être présente étant :\na) Supérieure ou égale à 500 m³ \nb) Supérieure ou égale à 50 m³ \nQuantité seuil bas au sens de l’article R. 511-10 : 5 000 t\nQuantité seuil haut au sens de l’article R. 511-10 : 50 000 t",
+      "classification": [],
+      "hazards": [],
+      "pictograms": [],
+      "sa": "À déterminer sur la FDS.",
+      "sb": "À déterminer sur la FDS.",
+      "sc": "À déterminer sur la FDS.",
+      "status": "Identification réglementaire uniquement",
+      "sources": [
+        "https://echa.europa.eu/information-on-chemicals/annex-vi-to-clp",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038247258/"
+      ],
+      "conditions": "Vérifier le champ réglementaire ci-dessous et la classification du produit réel."
+    }
+  ]
+}

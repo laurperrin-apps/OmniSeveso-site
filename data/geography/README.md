@@ -1,11 +1,11 @@
-# OmniSeveso - Geography - révision 3
+# OmniSeveso - Geography - révision 4
 
 Audit et préparation : 14 décembre 2026. Application : OmniSeveso 1.1.1 (build 107).
 
 ## Fichiers
 
 - `corrections.json` : 3 corrections documentaires (CF2P à Lure, Supplyweb à Démouville, Mix Buffet à Guer). Le point retenu reste indicatif.
-- `divergences.json` : 14 090 divergences non validées. Elles ne doivent jamais déplacer les marqueurs.
+- `divergences.json` : 14 090 divergences non validées, repriorisées en r4. Elles ne doivent jamais déplacer les marqueurs.
 - `manifest.json` : révision et SHA-256 des deux fichiers JSON. Publier ce manifeste en dernier après les deux autres fichiers.
 
 ## Sources et attribution
@@ -45,3 +45,11 @@ Règles de tri, non probabilistes : indice fort = original à 25 m ou moins du c
 Résultats : 154 priorité 1, 4 832 priorité 2, 9 104 priorité 3 ; 5 375 coordonnées originales partagées entre SIRET distincts ; 2 282 SIRET partagés. Ces ensembles peuvent se recouvrir. 165 divergences Seveso restent non corrigées. Les catégories ne représentent pas une probabilité d’erreur. Le code qualité 11 reste un filtre, aucune interprétation quantitative de `distance_precision` n’a été introduite faute de documentation primaire complète vérifiée.
 
 Les métadonnées supplémentaires ne déclenchent aucun déplacement. Le seul fichier autorisant le déplacement reste `corrections.json`.
+
+## Révision 4 - contrôle de masse IGN
+
+Source complémentaire : géocodage de masse IGN / Géoplateforme, fichier fourni par l'utilisateur le 14/12/2026. 13 908 adresses envoyées, 13 720 résultats OK, 188 autres statuts. Scores de 0,300 à 0,892 ; aucun >= 0,90. Le seuil exploratoire 0,80 n'est pas une probabilité. Critères : statut OK, numéro de voie, même code INSEE dans les trois enregistrements, égalité textuelle de l'adresse Géorisques et du result_name IGN après normalisation accents/casse/ponctuation, SIRET non partagé, écart de score >= 0,05 avec le second résultat lorsqu'il est disponible. Distances Haversine (rayon 6371008,8 m). 2 318 résultats passent ces filtres.
+
+1 601 positions Sirene à <=100 m de l'IGN et Géorisques à >=500 m ; 210 positions Géorisques à <=100 m et Sirene à >=500 m, sans coordonnées originales partagées. 12 279 autres. Aucun de ces résultats ne prouve l'emprise industrielle ; les sources de géocodage peuvent partager le même référentiel. 14 candidats stricts : parmi les 1 601, Sirene/IGN <=50 m, original partagé, original à <=250 m du centre, alternative à >250 m, régime A/E en exploitation, non Seveso. Ces 14 sont promus en priorité 1 ; les autres candidats Sirene sont au moins en priorité 2 ; aucune priorité antérieure n'est abaissée. Toutes les divergences et les trois corrections documentaires sont conservées. Les résultats détaillés restent dans le CSV d'audit local, non destiné à GitHub. Les coordonnées ne changent pas en r4.
+
+Priorités r4 : 154 / 5436 / 8500. Compatible build 107 ; aucun nouveau champ requis.

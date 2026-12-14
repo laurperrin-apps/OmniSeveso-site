@@ -1,11 +1,11 @@
-# OmniSeveso - Geography - révision 2
+# OmniSeveso - Geography - révision 3
 
-Audit et préparation : 14 décembre 2026. Application : OmniSeveso 1.1.1 (build 106).
+Audit et préparation : 14 décembre 2026. Application : OmniSeveso 1.1.1 (build 107).
 
 ## Fichiers
 
-- `corrections.json` : 1 correction documentaire (CF2P à Lure). Le point retenu reste indicatif.
-- `divergences.json` : 14 092 divergences non validées. Elles ne doivent jamais déplacer les marqueurs.
+- `corrections.json` : 3 corrections documentaires (CF2P à Lure, Supplyweb à Démouville, Mix Buffet à Guer). Le point retenu reste indicatif.
+- `divergences.json` : 14 090 divergences non validées. Elles ne doivent jamais déplacer les marqueurs.
 - `manifest.json` : révision et SHA-256 des deux fichiers JSON. Publier ce manifeste en dernier après les deux autres fichiers.
 
 ## Sources et attribution
@@ -30,3 +30,18 @@ Une divergence ne démontre pas une erreur. Sirene peut géolocaliser l'adresse 
 ## Diffusion
 
 Les fichiers contiennent uniquement les identifiants et points nécessaires à l'analyse géographique, sans nom de personne ni adresse postale. Avant chaque actualisation, vérifier les conditions de diffusion applicables et le statut des données sources ; ne pas conserver d'enregistrements retirés de la diffusion. Ne pas utiliser ce référentiel comme délimitation d'une zone d'effets ou d'une emprise industrielle.
+
+## Révision 3 - tri documentaire et nouvelles corrections
+
+La sélection initiale r2 reste décrite ci-dessus pour la reproductibilité historique. Deux divergences de niveau 1 sont promues en corrections documentaires après examen individuel, sans modification des coordonnées Sirene et sans certification de l’emprise :
+
+- Supplyweb, Démouville : [Géorisques](https://www.georisques.gouv.fr/risques/installations/donnees/details/0003902095), [aménageur SHEMA](https://www.shema.fr/projets/parc-dactivites-le-clos-neuf-demouville-caen/), [entrepôt cartographié dans OpenStreetMap via Mapcarta](https://mapcarta.com/fr/W1240965617). Écart Sirene / point cartographique : environ 91 m ; déplacement indicatif : 668 m.
+- Mix Buffet, Guer : [Géorisques](https://www.georisques.gouv.fr/risques/installations/donnees/details/0005503567), [site officiel, unités 1 et 2 et lien d’itinéraire](https://mixbuffet.fr/nos-sites/), [zone Val Coric Est, OpenStreetMap via Mapcarta](https://mapcarta.com/fr/W41969741). Écart Sirene / destination du lien d’itinéraire : environ 132 m ; déplacement indicatif : 2 950 m.
+
+Les 14 090 divergences restantes sont enrichies de deux champs optionnels, compatibles avec le build 106 : `sharedOriginal` (coordonnées projetées textuellement identiques, même commune et projection, au moins deux SIRET distincts dans le CSV national) et `reviewPriority` (1 à 3). L’ancien `level` conserve son sens initial.
+
+Règles de tri, non probabilistes : indice fort = original à 25 m ou moins du centre, alternative à plus de 250 m du centre, OU coordonnées partagées et original à 250 m ou moins du centre et alternative à plus de 250 m. Indice modéré = original à 100 m ou moins et alternative à plus de 250 m, OU coordonnées partagées et alternative à plus de 250 m. Priorité 1 = SIRET non partagé, indice fort, et Seveso ou A/E en exploitation. Priorité 2 = SIRET non partagé et (indice fort ou modéré ou Seveso), hors priorité 1. Priorité 3 = autres cas. Le partage de SIRET entraîne un contrôle d’identité physique, pas une présomption de précision.
+
+Résultats : 154 priorité 1, 4 832 priorité 2, 9 104 priorité 3 ; 5 375 coordonnées originales partagées entre SIRET distincts ; 2 282 SIRET partagés. Ces ensembles peuvent se recouvrir. 165 divergences Seveso restent non corrigées. Les catégories ne représentent pas une probabilité d’erreur. Le code qualité 11 reste un filtre, aucune interprétation quantitative de `distance_precision` n’a été introduite faute de documentation primaire complète vérifiée.
+
+Les métadonnées supplémentaires ne déclenchent aucun déplacement. Le seul fichier autorisant le déplacement reste `corrections.json`.

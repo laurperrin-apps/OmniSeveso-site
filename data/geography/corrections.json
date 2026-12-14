@@ -1,4 +1,1 @@
-{
-  "revision": 1,
-  "corrections": []
-}
+{"revision":2,"corrections":[{"aiot":"0005901195","siret":"44452613100024","commune":"70310","original":{"lat":47.6842388,"lon":6.4962413},"corrected":{"lat":47.6911916,"lon":6.473153},"centre":{"lat":47.6817,"lon":6.4933},"quality":"11","source":"Géorisques / INSEE-Sirene / CF2P / OpenStreetMap (via Mapcarta)","reason":"Position Sirene du même SIRET, corroborée par l'adresse officielle ZI du Tertre Landry et le point cartographique de l'ancienne usine IKEA à environ 209 m. Localisation indicative du site, validée sur documents, sans contrôle de terrain.","validatedAt":"2026-12-14","evidence":["https://www.georisques.gouv.fr/risques/installations/donnees/details/0005901195","https://annuaire-entreprises.data.gouv.fr/etablissement/44452613100024","https://www.cf2p.eu/contact/","https://mapcarta.com/fr/N4054918648"]}]}

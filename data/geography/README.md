@@ -1,3 +1,15 @@
+# Révision 6 - 2026-12-15
+
+Croisement local du fichier france-261214.osm.pbf (Geofabrik) avec 1 811 dossiers IGN r5. 3 548 points dans le périmètre métropolitain approximatif, 74 hors périmètre. Résultats fournis par Laurent Perrin.
+
+12 nouvelles localisations indicatives documentées : SIRET unique, commune concordante, IGN au numéro de voie en faveur de Sirene (critères r5), point Sirene inclus dans un polygone industriel OSM, concordance nominative normalisée exacte (code 2), aucun indice nominatif concurrent retenu au point Géorisques. La normalisation supprime notamment les formes juridiques et certains termes génériques. Absence d'objet OSM non probante. Pas de contrôle individuel sur le terrain ni de garantie sur la précision du point. Les autres divergences sont conservées.
+
+Total : 15 corrections, 14078 divergences, 154 dossiers prioritaires.
+
+Données cartographiques : © OpenStreetMap contributors, https://www.openstreetmap.org/copyright ; licence ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/ ; extrait Geofabrik https://download.geofabrik.de/europe/france.html. Les éléments dérivés d’OSM sont mis à disposition sous ODbL 1.0, sans modifier les licences des autres sources.
+
+Historique des révisions antérieures (ci-dessous, chiffres historiques).
+
 # OmniSeveso - Geography - révision 5
 
 Audit et préparation : 14 décembre 2026. Application : OmniSeveso 1.1.1 (build 107).

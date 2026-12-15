@@ -1,3 +1,11 @@
+# Révision 7 - 2026-12-15
+
+Audit OSM V2 sur 14 078 divergences, extrait métropolitain Geofabrik du 14/12/2026. 27 400 positions dans le périmètre approximatif, 756 exclues. 1 589 dossiers avec indice nominatif, dont 1 151 uniquement Sirene, 323 uniquement Géorisques, 115 des deux côtés. Les noms normalisés (code 2) ne garantissent pas l’identité physique.
+
+Une nouvelle correction indicative (Thévenod) : même SIRET et commune, concordance IGN existante, inclusion dans un polygone OSM commercial nommé et activité compatible, aucun indice nominatif concurrent exporté. Les autres candidats restent des divergences. 72 alternatives fortes sans corroboration IGN, 7 alternatives avec IGN mais usage non confirmé, 29 positions originales avec indice fort. Ces 108 dossiers sont prioritaires (certains l’étaient déjà). Total : 16 corrections, 14 077 divergences, 257 priorités 1. Les 15 anciennes corrections sont conservées. Aucune autre coordonnée modifiée. Le CSV d’audit local détaille les indices OSM ; l’application build 114 ne les affiche pas individuellement.
+
+© OpenStreetMap contributors, ODbL 1.0 : https://www.openstreetmap.org/copyright ; extrait https://download.geofabrik.de/europe/france.html. Aucun contrôle de terrain.
+
 # Révision 6 - 2026-12-15
 
 Croisement local du fichier france-261214.osm.pbf (Geofabrik) avec 1 811 dossiers IGN r5. 3 548 points dans le périmètre métropolitain approximatif, 74 hors périmètre. Résultats fournis par Laurent Perrin.

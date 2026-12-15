@@ -1,4 +1,4 @@
-# OmniSeveso - Geography - révision 4
+# OmniSeveso - Geography - révision 5
 
 Audit et préparation : 14 décembre 2026. Application : OmniSeveso 1.1.1 (build 107).
 
@@ -53,3 +53,7 @@ Source complémentaire : géocodage de masse IGN / Géoplateforme, fichier fourn
 1 601 positions Sirene à <=100 m de l'IGN et Géorisques à >=500 m ; 210 positions Géorisques à <=100 m et Sirene à >=500 m, sans coordonnées originales partagées. 12 279 autres. Aucun de ces résultats ne prouve l'emprise industrielle ; les sources de géocodage peuvent partager le même référentiel. 14 candidats stricts : parmi les 1 601, Sirene/IGN <=50 m, original partagé, original à <=250 m du centre, alternative à >250 m, régime A/E en exploitation, non Seveso. Ces 14 sont promus en priorité 1 ; les autres candidats Sirene sont au moins en priorité 2 ; aucune priorité antérieure n'est abaissée. Toutes les divergences et les trois corrections documentaires sont conservées. Les résultats détaillés restent dans le CSV d'audit local, non destiné à GitHub. Les coordonnées ne changent pas en r4.
 
 Priorités r4 : 154 / 5436 / 8500. Compatible build 107 ; aucun nouveau champ requis.
+
+## Révision 5 - restitution des preuves IGN (build 108)
+
+Les 1 811 résultats IGN corroborants de r4 sont intégrés aux entrées correspondantes sous `ignEvidence` : `side` (sirene ou georisques), `point` WGS84 et `score`. Ils n’autorisent aucun déplacement et ne certifient pas l’emprise. Les 210 positions originales corroborées restent dans les divergences au sens de l’écart entre sources ; les 1 601 alternatives corroborées restent candidates. Les 12 279 autres entrées ne portent pas ce champ. Trois corrections et 154 priorités 1 inchangées. Aucun résultat OSM nouveau n’est intégré. Date du géocodage inchangée (14/12/2026).

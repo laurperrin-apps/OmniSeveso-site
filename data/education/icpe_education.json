@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 3,
-  "date": "2026-12-15",
+  "revision": 4,
+  "date": "2026-12-16",
   "chapters": [
     {
       "id": "purpose",
@@ -799,7 +799,7 @@
         "Sous le seuil"
       ],
       "correct": 0,
-      "explanation": "750 est au moins égal à 100 et inférieur à 1 000 m³ : D. La conclusion porte uniquement sur 2714.",
+      "explanation": "750 est au moins égal à 100 et inférieur à 1 000 m³ : D. La conclusion porte uniquement sur 2714. Référence : Rubrique 2714 de la nomenclature ICPE.",
       "number": "2714",
       "difficulty": "Découverte"
     },
@@ -831,7 +831,7 @@
         "Les deux stockages sont indépendants"
       ],
       "correct": 1,
-      "explanation": "La masse agrégée est de 6 t. Le seuil bas de 5 t est atteint et le seuil haut de 50 t ne l’est pas.",
+      "explanation": "La masse agrégée est de 6 t. Le seuil bas de 5 t est atteint et le seuil haut de 50 t ne l’est pas. Référence : Rubrique 4715 de la nomenclature ICPE.",
       "number": "4715",
       "difficulty": "Intermédiaire"
     },
@@ -991,7 +991,7 @@
         "Impossible avec un seuil exact"
       ],
       "correct": 1,
-      "explanation": "500/500 = 1 et 500/5 000 = 0,10. Le seuil bas direct est atteint, le haut ne l’est pas.",
+      "explanation": "500/500 = 1 et 500/5 000 = 0,10. Le seuil bas direct est atteint, le haut ne l’est pas. Référence : Rubrique 4722 de la nomenclature ICPE.",
       "number": "4722",
       "difficulty": "Découverte"
     },
@@ -1007,7 +1007,7 @@
         "Aucun car égalité"
       ],
       "correct": 2,
-      "explanation": "50 t est exactement le seuil haut. L’égalité suffit au dépassement direct réglementaire.",
+      "explanation": "50 t est exactement le seuil haut. L’égalité suffit au dépassement direct réglementaire. Référence : Rubrique 4715 de la nomenclature ICPE.",
       "number": "4715",
       "difficulty": "Intermédiaire"
     },
@@ -1023,7 +1023,7 @@
         "450 t, seuil non atteint"
       ],
       "correct": 3,
-      "explanation": "450 000 kg / 1 000 = 450 t. Le rapport direct est 0,90. Le statut global nécessite les autres vérifications.",
+      "explanation": "450 000 kg / 1 000 = 450 t. Le rapport direct est 0,90. Le statut global nécessite les autres vérifications. Référence : Rubrique 4722 de la nomenclature ICPE.",
       "number": "4722",
       "difficulty": "Intermédiaire"
     },
@@ -1271,7 +1271,7 @@
       "id": 31,
       "title": "Inventaire des utilités",
       "scenario": "Une usine dispose d’une chaufferie et d’un atelier principal.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelles activités faut-il recenser ?",
       "choices": [
         "Utiliser uniquement le SIRET",
         "Recenser les deux",
@@ -1287,7 +1287,7 @@
       "id": 32,
       "title": "FDS section 2",
       "scenario": "Une équipe cherche la classification d’un mélange commercial.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Dans quelle section rechercher la classification CLP ?",
       "choices": [
         "Consulter seulement la section 1",
         "Consulter la section 2",
@@ -1303,7 +1303,7 @@
       "id": 33,
       "title": "FDS section 3",
       "scenario": "Le technicien recherche les composants déclarés d’un mélange.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Dans quelle section rechercher la composition déclarée ?",
       "choices": [
         "Consulter le plan cadastral",
         "Consulter seulement la section 16",
@@ -1319,7 +1319,7 @@
       "id": 34,
       "title": "FDS section 9",
       "scenario": "Une question porte sur le point d’éclair d’un liquide.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Dans quelle section rechercher le point d’éclair ?",
       "choices": [
         "Consulter le régime ICPE",
         "Consulter uniquement le pictogramme",
@@ -1335,7 +1335,7 @@
       "id": 35,
       "title": "FDS section 10",
       "scenario": "Deux produits peuvent être incompatibles.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Dans quelle section rechercher les incompatibilités chimiques ?",
       "choices": [
         "Consulter le code postal",
         "Consulter la section 10",
@@ -1351,7 +1351,7 @@
       "id": 36,
       "title": "FDS section 15",
       "scenario": "Le responsable recherche les informations réglementaires de la FDS.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle section de la FDS consulter en premier ?",
       "choices": [
         "Consulter le prix",
         "Consulter la section 5 seulement",
@@ -1367,7 +1367,7 @@
       "id": 37,
       "title": "Version de la FDS",
       "scenario": "Deux FDS du même produit portent des dates différentes.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle précaution prendre avant d’utiliser une FDS ?",
       "choices": [
         "Ignorer la date",
         "Toujours retenir la plus ancienne",
@@ -1383,7 +1383,7 @@
       "id": 38,
       "title": "Nom commercial",
       "scenario": "Deux liquides ont le même nom commercial mais des fournisseurs différents.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment vérifier les dangers de ces deux produits ?",
       "choices": [
         "Vérifier leurs FDS respectives",
         "Supposer leur composition identique",
@@ -1399,7 +1399,7 @@
       "id": 39,
       "title": "Danger et exposition",
       "scenario": "Un produit dangereux est stocké dans un contenant fermé.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Le confinement supprime-t-il le danger intrinsèque ?",
       "choices": [
         "Le risque est toujours maximal",
         "Le produit perd sa classification",
@@ -1415,7 +1415,7 @@
       "id": 40,
       "title": "Pictogramme SGH01",
       "scenario": "Une étiquette porte le symbole de la bombe explosant.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment interpréter le pictogramme SGH01 ?",
       "choices": [
         "Identifier un danger relevant de ce symbole et vérifier la catégorie",
         "Déduire le statut seuil haut",
@@ -1431,7 +1431,7 @@
       "id": 41,
       "title": "Pictogramme SGH02",
       "scenario": "Un bidon porte une flamme.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle information complémentaire faut-il rechercher ?",
       "choices": [
         "Conclure automatiquement à H225",
         "Conclure à une toxicité aiguë",
@@ -1447,7 +1447,7 @@
       "id": 42,
       "title": "Pictogramme SGH03",
       "scenario": "Un produit porte une flamme sur un cercle.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quel danger ce pictogramme invite-t-il à rechercher ?",
       "choices": [
         "Déduire le régime E",
         "Rechercher le danger comburant",
@@ -1463,7 +1463,7 @@
       "id": 43,
       "title": "Pictogramme SGH05",
       "scenario": "Un produit porte le symbole de corrosion.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment préciser la signification du pictogramme SGH05 ?",
       "choices": [
         "Vérifier les dangers de corrosion correspondants",
         "Conclure à H400",
@@ -1479,7 +1479,7 @@
       "id": 44,
       "title": "Pictogramme SGH06",
       "scenario": "Une FDS porte une tête de mort.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle classe de danger faut-il examiner ?",
       "choices": [
         "Conclure à une cancérogénicité certaine",
         "Déduire le stock maximal",
@@ -1495,7 +1495,7 @@
       "id": 45,
       "title": "Pictogramme SGH07",
       "scenario": "Une étiquette porte un point d’exclamation.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment identifier précisément les dangers signalés ?",
       "choices": [
         "Déduire le régime DC",
         "Conclure à un explosif",
@@ -1511,7 +1511,7 @@
       "id": 46,
       "title": "Pictogramme SGH08",
       "scenario": "Une silhouette avec une étoile thoracique apparaît.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment interpréter ce pictogramme de danger pour la santé ?",
       "choices": [
         "Déduire Sa automatiquement",
         "Supposer une toxicité aiguë de catégorie 1",
@@ -1527,7 +1527,7 @@
       "id": 47,
       "title": "Pictogramme SGH09",
       "scenario": "Un emballage porte un arbre et un poisson morts.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle classe de danger faut-il examiner ?",
       "choices": [
         "Ignorer la FDS",
         "Conclure à un risque incendie",
@@ -1543,7 +1543,7 @@
       "id": 48,
       "title": "Mention H et conseil P",
       "scenario": "Une étiquette présente H et P suivis de chiffres.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Que signifient les codes H et P ?",
       "choices": [
         "H est une quantité",
         "P est un régime",
@@ -1559,7 +1559,7 @@
       "id": 49,
       "title": "SIRET",
       "scenario": "Une société possède deux établissements.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quel identifiant distingue les deux établissements ?",
       "choices": [
         "Assimiler les deux adresses",
         "Identifier chaque établissement avec son SIRET",
@@ -1575,7 +1575,7 @@
       "id": 50,
       "title": "Code APE",
       "scenario": "Une usine a pour activité principale la fabrication de meubles.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment déterminer les rubriques ICPE pertinentes ?",
       "choices": [
         "Recenser les procédés et produits réellement présents",
         "Déduire le statut Seveso du nom",
@@ -1591,7 +1591,7 @@
       "id": 51,
       "title": "Géorisques",
       "scenario": "Une fiche publique indique un régime.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle précaution prendre avant de reprendre ce classement ?",
       "choices": [
         "Vérifier la date et les documents applicables",
         "Assimiler le régime à un niveau de risque",
@@ -1607,7 +1607,7 @@
       "id": 52,
       "title": "Localisation administrative",
       "scenario": "Deux sources donnent des coordonnées différentes pour un établissement.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment traiter cet écart de coordonnées ?",
       "choices": [
         "Déduire le régime du point",
         "Moyenner les points sans contrôle",
@@ -1623,7 +1623,7 @@
       "id": 53,
       "title": "Arrêté préfectoral",
       "scenario": "Un exploitant possède un arrêté propre à son établissement.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quel document faut-il examiner pour connaître ces prescriptions ?",
       "choices": [
         "Le remplacer par une FDS",
         "Le remplacer par le code APE",
@@ -1639,7 +1639,7 @@
       "id": 54,
       "title": "Quantité annuelle",
       "scenario": "Un site reçoit 2 000 t par an mais ne stocke jamais plus de 20 t.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle distinction est nécessaire pour le recensement Seveso ?",
       "choices": [
         "Retenir toujours 2 000 t pour Seveso",
         "Distinguer flux annuel et quantité maximale présente",
@@ -1655,7 +1655,7 @@
       "id": 55,
       "title": "Unité de volume",
       "scenario": "Un réservoir est décrit en m³ et un seuil en tonnes.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle donnée est nécessaire pour convertir ce volume en masse ?",
       "choices": [
         "Assimiler toujours 1 m³ à 1 t",
         "Additionner les unités",
@@ -1671,7 +1671,7 @@
       "id": 56,
       "title": "Déchets",
       "scenario": "Un atelier produit un déchet dangereux.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment traiter ce déchet dans l’analyse réglementaire ?",
       "choices": [
         "Examiner ses propriétés et les rubriques applicables",
         "Utiliser seulement son prix",
@@ -1687,7 +1687,7 @@
       "id": 57,
       "title": "Projet d’extension",
       "scenario": "Un nouveau stockage est envisagé.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "À quel moment faut-il évaluer le classement projeté ?",
       "choices": [
         "Conserver toutes les masses anciennes",
         "Ignorer les nouveaux dangers",
@@ -1703,7 +1703,7 @@
       "id": 58,
       "title": "Date du référentiel",
       "scenario": "Deux éditions de la nomenclature sont disponibles.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment choisir le référentiel applicable ?",
       "choices": [
         "Identifier l’édition applicable à la situation étudiée",
         "Ignorer les dates",
@@ -1719,7 +1719,7 @@
       "id": 59,
       "title": "Document de synthèse",
       "scenario": "Une étude comporte seulement une conclusion.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Que faut-il ajouter pour rendre l’étude vérifiable ?",
       "choices": [
         "Ajouter données, hypothèses, calculs et références",
         "Ne garder que la couleur du régime",
@@ -1735,7 +1735,7 @@
       "id": 60,
       "title": "Régime et danger",
       "scenario": "Deux installations relèvent de régimes différents.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Peut-on comparer directement les risques à partir des régimes ?",
       "choices": [
         "La plus réglementée est toujours la plus dangereuse",
         "La moins réglementée ne présente aucun risque",
@@ -1751,7 +1751,7 @@
       "id": 61,
       "title": "IED",
       "scenario": "Une activité peut relever de la directive sur les émissions industrielles.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment examiner le statut Seveso de cette activité ?",
       "choices": [
         "IED remplace le CLP",
         "Vérifier séparément les critères IED et Seveso",
@@ -1767,7 +1767,7 @@
       "id": 62,
       "title": "Inspection",
       "scenario": "La date de dernière inspection est récente.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Que permet de conclure la seule date d’inspection ?",
       "choices": [
         "Déduire que tout est conforme",
         "Ne pas assimiler cette date à une certification générale de conformité",
@@ -1783,7 +1783,7 @@
       "id": 63,
       "title": "Rubrique sans données",
       "scenario": "La capacité maximale d’une activité est inconnue.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle démarche est nécessaire avant de déterminer le régime ?",
       "choices": [
         "Collecter la donnée avant de conclure",
         "Retenir zéro",
@@ -1799,7 +1799,7 @@
       "id": 64,
       "title": "Stock tampon",
       "scenario": "Une chaîne possède un stockage intermédiaire.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment intégrer le stockage intermédiaire à l’inventaire ?",
       "choices": [
         "Le compter trois fois",
         "L’ignorer car il est intermédiaire",
@@ -1815,7 +1815,7 @@
       "id": 65,
       "title": "Masse nette",
       "scenario": "Une palette contient produit et emballage.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle masse faut-il comparer au seuil applicable ?",
       "choices": [
         "Retenir le nombre de palettes en tonnes",
         "Ignorer les unités",
@@ -1831,7 +1831,7 @@
       "id": 66,
       "title": "Seuil haut",
       "scenario": "Un calcul atteint un critère haut Seveso.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Quelle qualification retenir si ce critère est confirmé ?",
       "choices": [
         "Retenir seulement bas",
         "Déduire le régime de chaque atelier",
@@ -1846,8 +1846,8 @@
     {
       "id": 67,
       "title": "Cumul Sa",
-      "scenario": "Un tableau présente Sa, Sb et Sc.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "scenario": "Dans une étude Seveso, le responsable examine les catégories pertinentes de toxicité aiguë. Le tableau de synthèse comporte les sommes Sa, Sb et Sc.",
+      "question": "À quelle famille de dangers correspond Sa ?",
       "choices": [
         "Identifier Sa comme la famille santé",
         "Identifier Sa comme une surface",
@@ -1855,15 +1855,15 @@
         "Identifier Sa comme la famille physique"
       ],
       "correct": 0,
-      "explanation": "Les familles sont évaluées séparément.",
+      "explanation": "Sa concerne les catégories et mentions de danger pour la santé visées par les rubriques 4100 à 4199. Toutes les classifications de danger pour la santé ne contribuent pas nécessairement à Sa. Les trois familles sont évaluées séparément. Article R. 511-11 II du Code de l’environnement.",
       "number": "",
       "difficulty": "Découverte"
     },
     {
       "id": 68,
       "title": "Cumul Sb",
-      "scenario": "Un tableau présente Sa, Sb et Sc.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "scenario": "Dans une étude Seveso, un ingénieur examine les dangers physiques d’un stockage de liquides inflammables. Le tableau comporte les sommes Sa, Sb et Sc.",
+      "question": "À quelle famille de dangers correspond Sb ?",
       "choices": [
         "Identifier Sb comme la famille santé",
         "Identifier Sb comme la famille physique",
@@ -1871,15 +1871,15 @@
         "Identifier Sb comme une masse"
       ],
       "correct": 1,
-      "explanation": "La famille Sb concerne les dangers physiques visés par les textes.",
+      "explanation": "Sb concerne les dangers physiques visés par les rubriques 4200 à 4499. La classification complète et les conditions applicables déterminent les contributions. Article R. 511-11 II du Code de l’environnement.",
       "number": "",
       "difficulty": "Découverte"
     },
     {
       "id": 69,
       "title": "Cumul Sc",
-      "scenario": "Un tableau présente Sa, Sb et Sc.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "scenario": "Dans une étude Seveso, un ingénieur examine les dangers pour le milieu aquatique. Le tableau comporte les sommes Sa, Sb et Sc.",
+      "question": "À quelle famille de dangers correspond Sc ?",
       "choices": [
         "Identifier Sc comme la famille environnement",
         "Identifier Sc comme un rayon",
@@ -1887,7 +1887,7 @@
         "Identifier Sc comme la famille physique"
       ],
       "correct": 0,
-      "explanation": "Les dangers environnementaux pertinents alimentent Sc.",
+      "explanation": "Sc concerne les dangers environnementaux visés par les rubriques 4500 à 4599. Il faut vérifier les catégories pertinentes, et non uniquement la présence du pictogramme SGH09. Article R. 511-11 II du Code de l’environnement.",
       "number": "",
       "difficulty": "Découverte"
     },
@@ -1895,7 +1895,7 @@
       "id": 70,
       "title": "Données incertaines",
       "scenario": "Un inventaire contient une estimation non confirmée.",
-      "question": "Quelle interprétation ou démarche retenir ?",
+      "question": "Comment traiter cette estimation dans le dossier ?",
       "choices": [
         "Présenter l’estimation comme certaine",
         "Supprimer la ligne",
@@ -1910,7 +1910,7 @@
     {
       "id": 71,
       "title": "Atelier de peinture - masses simultanées",
-      "scenario": "Inventaire fictif : deux récipients du même produit contiennent au maximum 12 t et 8 t simultanément. Seuil fictif : 20 t.",
+      "scenario": "Un atelier de peinture stocke un même mélange dans deux cuves. Inventaire fictif : deux récipients du même produit contiennent au maximum 12 t et 8 t simultanément. Seuil fictif : 20 t.",
       "question": "Quelle comparaison directe ?",
       "choices": [
         "12 t, seuil non atteint",
@@ -1951,7 +1951,7 @@
         "Seuil bas par cumul"
       ],
       "correct": 2,
-      "explanation": "Sa bas = 0,70 ; Sa haut = 0,175. Aucun seuil direct atteint. Comparer les sommes séparément à 1.",
+      "explanation": "Sa bas = 20/50 + 15/50 = 0,70 ; Sa haut = 20/200 + 15/200 = 0,175. Chaque masse reste inférieure à son seuil bas direct. Aucune somme n’atteint 1. Les familles sont examinées séparément. Exemple fictif.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2015,7 +2015,7 @@
         "Oui, si le stock est liquide"
       ],
       "correct": 0,
-      "explanation": "La fraction vaut 1 %. Même si elle ne dépasse pas 2 %, la condition de localisation n’est pas satisfaite. Article R. 511-11.",
+      "explanation": "La fraction vaut 1 %. Le critère quantitatif est satisfait, mais la condition de localisation ne l’est pas : aucune exclusion n’est justifiée. Article R. 511-11 II e) du Code de l’environnement.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2023,7 +2023,7 @@
       "id": 78,
       "title": "Atelier de peinture - extension de capacité",
       "scenario": "Capacité simultanée actuelle 30 t ; extension de 25 t. Seuil fictif 60 t.",
-      "question": "Quelle grandeur réexaminer ?",
+      "question": "Quelle capacité maximale faut-il retenir après le projet ?",
       "choices": [
         "55 t",
         "25 t",
@@ -2031,14 +2031,14 @@
         "30 t"
       ],
       "correct": 0,
-      "explanation": "La situation projetée vaut 30+25 = 55 t ; comparer au seuil et examiner les démarches avant modification.",
+      "explanation": "La capacité projetée est de 30 + 25 = 55 t. Elle reste inférieure au seuil fictif de 60 t. Vérifier les autres critères et les démarches applicables avant modification.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
     {
       "id": 79,
       "title": "Plateforme logistique - masses simultanées",
-      "scenario": "Inventaire fictif : deux récipients du même produit contiennent au maximum 15 t et 10 t simultanément. Seuil fictif : 25 t.",
+      "scenario": "Une plateforme de distribution entrepose un même mélange dans deux zones de stockage. Inventaire fictif : deux récipients du même produit contiennent au maximum 15 t et 10 t simultanément. Seuil fictif : 25 t.",
       "question": "Quelle comparaison directe ?",
       "choices": [
         "25 t, seuil non atteint",
@@ -2079,7 +2079,7 @@
         "Aucun seuil Seveso atteint"
       ],
       "correct": 3,
-      "explanation": "Sa bas = 0,90 ; Sa haut = 0,225. Aucun seuil direct atteint. Comparer les sommes séparément à 1.",
+      "explanation": "Sa bas = 25/50 + 20/50 = 0,90 ; Sa haut = 25/200 + 20/200 = 0,225. Chaque masse reste inférieure à son seuil bas direct. Aucune somme n’atteint 1. Les familles sont examinées séparément. Exemple fictif.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2143,7 +2143,7 @@
         "Oui, si le stock est liquide"
       ],
       "correct": 0,
-      "explanation": "La fraction vaut 2 %. Même si elle ne dépasse pas 2 %, la condition de localisation n’est pas satisfaite. Article R. 511-11.",
+      "explanation": "La fraction vaut 2 %. Le critère quantitatif est satisfait, mais la condition de localisation ne l’est pas : aucune exclusion n’est justifiée. Article R. 511-11 II e) du Code de l’environnement.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2151,7 +2151,7 @@
       "id": 86,
       "title": "Plateforme logistique - extension de capacité",
       "scenario": "Capacité simultanée actuelle 40 t ; extension de 25 t. Seuil fictif 60 t.",
-      "question": "Quelle grandeur réexaminer ?",
+      "question": "Quelle capacité maximale faut-il retenir après le projet ?",
       "choices": [
         "40 t",
         "65 t",
@@ -2159,14 +2159,14 @@
         "25 t"
       ],
       "correct": 1,
-      "explanation": "La situation projetée vaut 40+25 = 65 t ; comparer au seuil et examiner les démarches avant modification.",
+      "explanation": "La capacité projetée est de 40 + 25 = 65 t. Elle atteint ou dépasse le seuil fictif de 60 t. Vérifier les autres critères et les démarches applicables avant modification.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
     {
       "id": 87,
       "title": "Usine de transformation - masses simultanées",
-      "scenario": "Inventaire fictif : deux récipients du même produit contiennent au maximum 18 t et 12 t simultanément. Seuil fictif : 30 t.",
+      "scenario": "Un atelier de traitement de surface dispose de deux réservoirs du même mélange. Inventaire fictif : deux récipients du même produit contiennent au maximum 18 t et 12 t simultanément. Seuil fictif : 30 t.",
       "question": "Quelle comparaison directe ?",
       "choices": [
         "18 t, seuil non atteint",
@@ -2207,7 +2207,7 @@
         "Seuil haut par cumul"
       ],
       "correct": 2,
-      "explanation": "Sa bas = 1,10 ; Sa haut = 0,275. Aucun seuil direct atteint. Comparer les sommes séparément à 1.",
+      "explanation": "Sa bas = 30/50 + 25/50 = 1,10 ; Sa haut = 30/200 + 25/200 = 0,275. Chaque masse reste inférieure à son seuil bas direct. Le seuil bas est atteint par cumul, sans atteindre le haut. Les familles sont examinées séparément. Exemple fictif.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2271,7 +2271,7 @@
         "Oui, si la FDS existe"
       ],
       "correct": 0,
-      "explanation": "La fraction vaut 3 %. Même si elle ne dépasse pas 2 %, la condition de localisation n’est pas satisfaite. Article R. 511-11.",
+      "explanation": "La fraction vaut 3 %. Le critère quantitatif n’est pas satisfait. De plus, la condition de localisation ne l’est pas non plus : aucune exclusion n’est justifiée. Article R. 511-11 II e) du Code de l’environnement.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2279,7 +2279,7 @@
       "id": 94,
       "title": "Usine de transformation - extension de capacité",
       "scenario": "Capacité simultanée actuelle 50 t ; extension de 25 t. Seuil fictif 60 t.",
-      "question": "Quelle grandeur réexaminer ?",
+      "question": "Quelle capacité maximale faut-il retenir après le projet ?",
       "choices": [
         "50 t",
         "25 t",
@@ -2287,14 +2287,14 @@
         "110 t"
       ],
       "correct": 2,
-      "explanation": "La situation projetée vaut 50+25 = 75 t ; comparer au seuil et examiner les démarches avant modification.",
+      "explanation": "La capacité projetée est de 50 + 25 = 75 t. Elle atteint ou dépasse le seuil fictif de 60 t. Vérifier les autres critères et les démarches applicables avant modification.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
     {
       "id": 95,
       "title": "Atelier de maintenance - masses simultanées",
-      "scenario": "Inventaire fictif : deux récipients du même produit contiennent au maximum 21 t et 14 t simultanément. Seuil fictif : 35 t.",
+      "scenario": "Un atelier de maintenance conserve un même produit dans deux stockages distincts. Inventaire fictif : deux récipients du même produit contiennent au maximum 21 t et 14 t simultanément. Seuil fictif : 35 t.",
       "question": "Quelle comparaison directe ?",
       "choices": [
         "14 t, seuil non atteint",
@@ -2335,7 +2335,7 @@
         "Seuil haut par cumul"
       ],
       "correct": 2,
-      "explanation": "Sa bas = 1,30 ; Sa haut = 0,325. Aucun seuil direct atteint. Comparer les sommes séparément à 1.",
+      "explanation": "Sa bas = 35/50 + 30/50 = 1,30 ; Sa haut = 35/200 + 30/200 = 0,325. Chaque masse reste inférieure à son seuil bas direct. Le seuil bas est atteint par cumul, sans atteindre le haut. Les familles sont examinées séparément. Exemple fictif.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2399,7 +2399,7 @@
         "Oui, si le stock est liquide"
       ],
       "correct": 2,
-      "explanation": "La fraction vaut 4 %. Même si elle ne dépasse pas 2 %, la condition de localisation n’est pas satisfaite. Article R. 511-11.",
+      "explanation": "La fraction vaut 4 %. Le critère quantitatif n’est pas satisfait. De plus, la condition de localisation ne l’est pas non plus : aucune exclusion n’est justifiée. Article R. 511-11 II e) du Code de l’environnement.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2407,7 +2407,7 @@
       "id": 102,
       "title": "Atelier de maintenance - extension de capacité",
       "scenario": "Capacité simultanée actuelle 60 t ; extension de 25 t. Seuil fictif 60 t.",
-      "question": "Quelle grandeur réexaminer ?",
+      "question": "Quelle capacité maximale faut-il retenir après le projet ?",
       "choices": [
         "25 t",
         "60 t",
@@ -2415,14 +2415,14 @@
         "85 t"
       ],
       "correct": 3,
-      "explanation": "La situation projetée vaut 60+25 = 85 t ; comparer au seuil et examiner les démarches avant modification.",
+      "explanation": "La capacité projetée est de 60 + 25 = 85 t. Elle atteint ou dépasse le seuil fictif de 60 t. Vérifier les autres critères et les démarches applicables avant modification.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
     {
       "id": 103,
       "title": "Site de formulation - masses simultanées",
-      "scenario": "Inventaire fictif : deux récipients du même produit contiennent au maximum 24 t et 16 t simultanément. Seuil fictif : 40 t.",
+      "scenario": "Un site de formulation stocke un même produit en amont et en aval de son procédé. Inventaire fictif : deux récipients du même produit contiennent au maximum 24 t et 16 t simultanément. Seuil fictif : 40 t.",
       "question": "Quelle comparaison directe ?",
       "choices": [
         "40 t, seuil atteint",
@@ -2463,7 +2463,7 @@
         "Seuil haut par cumul"
       ],
       "correct": 1,
-      "explanation": "Sa bas = 1,50 ; Sa haut = 0,375. Aucun seuil direct atteint. Comparer les sommes séparément à 1.",
+      "explanation": "Sa bas = 40/50 + 35/50 = 1,50 ; Sa haut = 40/200 + 35/200 = 0,375. Chaque masse reste inférieure à son seuil bas direct. Le seuil bas est atteint par cumul, sans atteindre le haut. Les familles sont examinées séparément. Exemple fictif.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2527,7 +2527,7 @@
         "Oui, car inférieur au seuil direct"
       ],
       "correct": 0,
-      "explanation": "La fraction vaut 5 %. Même si elle ne dépasse pas 2 %, la condition de localisation n’est pas satisfaite. Article R. 511-11.",
+      "explanation": "La fraction vaut 5 %. Le critère quantitatif n’est pas satisfait. De plus, la condition de localisation ne l’est pas non plus : aucune exclusion n’est justifiée. Article R. 511-11 II e) du Code de l’environnement.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2535,7 +2535,7 @@
       "id": 110,
       "title": "Site de formulation - extension de capacité",
       "scenario": "Capacité simultanée actuelle 70 t ; extension de 25 t. Seuil fictif 60 t.",
-      "question": "Quelle grandeur réexaminer ?",
+      "question": "Quelle capacité maximale faut-il retenir après le projet ?",
       "choices": [
         "95 t",
         "130 t",
@@ -2543,7 +2543,7 @@
         "25 t"
       ],
       "correct": 0,
-      "explanation": "La situation projetée vaut 70+25 = 95 t ; comparer au seuil et examiner les démarches avant modification.",
+      "explanation": "La capacité projetée est de 70 + 25 = 95 t. Elle atteint ou dépasse le seuil fictif de 60 t. Vérifier les autres critères et les démarches applicables avant modification.",
       "number": "",
       "difficulty": "Intermédiaire"
     },
@@ -2559,7 +2559,7 @@
         "Données insuffisantes"
       ],
       "correct": 0,
-      "explanation": "Sa bas = 30/50 + 35/100 = 0,95 ; Sa haut = 0,237. Comparer aussi chaque masse aux seuils directs ; aucun seuil haut atteint.",
+      "explanation": "Sa bas = 30/50 + 35/100 = 0,95 ; Sa haut = 0,2375. Comparer aussi chaque masse aux seuils directs ; aucun seuil haut atteint.",
       "number": "",
       "difficulty": "Expert"
     },
@@ -2591,7 +2591,7 @@
         "Seuil haut en additionnant Sa et Sb"
       ],
       "correct": 2,
-      "explanation": "Sa bas = 0,80, Sb bas = 0,55 ; les sommes haut valent respectivement 0,200 et 0,138. Pas de seuil haut direct. Ne pas additionner les familles.",
+      "explanation": "Sa bas = 0,80, Sb bas = 0,55 ; les sommes haut valent respectivement 0,200 et 0,1375. Pas de seuil haut direct. Ne pas additionner les familles.",
       "number": "",
       "difficulty": "Expert"
     },
@@ -2671,7 +2671,7 @@
         "Seuil haut direct"
       ],
       "correct": 2,
-      "explanation": "Sc bas passe de 0,75 à 1,05 ; Sc haut après projet = 0,263. Aucune masse ne dépasse le seuil haut ; aucun seuil bas direct atteint. Examiner les démarches avant modification.",
+      "explanation": "Sc bas passe de 0,75 à 1,05 ; Sc haut après projet = 0,2625. Aucune masse ne dépasse le seuil haut ; aucun seuil bas direct atteint. Examiner les démarches avant modification.",
       "number": "",
       "difficulty": "Expert"
     },
@@ -2783,7 +2783,7 @@
         "Seuil bas automatiquement"
       ],
       "correct": 1,
-      "explanation": "La valeur arrondie affichée n’est pas la valeur de décision. 0,9996 reste inférieur à 1 ; examiner aussi les incertitudes de l’inventaire.",
+      "explanation": "La valeur arrondie affichée n’est pas la valeur de décision : 0,9996 reste inférieur à 1. Dans les hypothèses indiquées, aucun critère de dépassement direct ni de cumul n’est atteint. En pratique, examiner aussi les incertitudes de l’inventaire.",
       "number": "",
       "difficulty": "Expert"
     },
@@ -2870,7 +2870,7 @@
     {
       "id": 131,
       "title": "Classification et priorité ICPE",
-      "scenario": "Un produit non nommé relève de deux rubriques génériques fictives X et Y avec seuils hauts 200 et 100 t. Les deux critères sont confirmés.",
+      "scenario": "Un produit non nommé relève de deux rubriques génériques fictives X et Y, comprises entre 4100 et 4699, avec seuils hauts respectifs de 200 et 100 t. Les deux critères sont confirmés ; aucune rubrique prioritaire ne s’applique.",
       "question": "Quelle priorité de classement appliquer entre X et Y ?",
       "choices": [
         "Choisir selon le nom commercial",
@@ -2879,7 +2879,7 @@
         "Y, seuil haut le plus bas"
       ],
       "correct": 3,
-      "explanation": "R. 511-12 organise la priorité de classement entre rubriques génériques. Cela ne dispense pas de recenser les dangers pour les cumuls Seveso.",
+      "explanation": "Dans ce cas, R. 511-12 donne la priorité à la rubrique générique au seuil haut le plus bas (Y : 100 t). Cette priorité de classement ne dispense pas de recenser les dangers pertinents pour les cumuls Seveso.",
       "number": "",
       "difficulty": "Expert"
     },
@@ -3071,7 +3071,7 @@
         "Données insuffisantes"
       ],
       "correct": 0,
-      "explanation": "Sa bas = 50/50 + 55/100 = 1,55 ; Sa haut = 0,388. Comparer aussi chaque masse aux seuils directs ; aucun seuil haut atteint.",
+      "explanation": "Sa bas = 50/50 + 55/100 = 1,55 ; Sa haut = 0,3875. Comparer aussi chaque masse aux seuils directs ; aucun seuil haut atteint.",
       "number": "",
       "difficulty": "Expert"
     },
@@ -3103,7 +3103,7 @@
         "Seuil haut en additionnant Sa et Sb"
       ],
       "correct": 1,
-      "explanation": "Sa bas = 1,40, Sb bas = 0,95 ; les sommes haut valent respectivement 0,350 et 0,238. Pas de seuil haut direct. Ne pas additionner les familles.",
+      "explanation": "Sa bas = 1,40, Sb bas = 0,95 ; les sommes haut valent respectivement 0,350 et 0,2375. Pas de seuil haut direct. Ne pas additionner les familles.",
       "number": "",
       "difficulty": "Expert"
     },
@@ -3183,7 +3183,7 @@
         "Seuil bas après extension"
       ],
       "correct": 3,
-      "explanation": "Sc bas passe de 0,95 à 1,25 ; Sc haut après projet = 0,312. Aucune masse ne dépasse le seuil haut ; aucun seuil bas direct atteint. Examiner les démarches avant modification.",
+      "explanation": "Sc bas passe de 0,95 à 1,25 ; Sc haut après projet = 0,3125. Aucune masse ne dépasse le seuil haut ; aucun seuil bas direct atteint. Examiner les démarches avant modification.",
       "number": "",
       "difficulty": "Expert"
     }
